@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-16 19:18 UTC",
+  "generated_at": "2026-11-23 20:55 UTC",
   "group_name": "TIME-AD",
   "researchers_processed": 84,
   "failures": [],
-  "collaboration_count": 503,
+  "collaboration_count": 505,
   "collaborating_pairs": [
     {
       "researchers": [
@@ -1086,6 +1086,13 @@
     {
       "researchers": [
         "Anusha Vable",
+        "Suzanna Martinez"
+      ],
+      "shared_publications": 2
+    },
+    {
+      "researchers": [
+        "Anusha Vable",
         "Tanisha Hill-Jarrett"
       ],
       "shared_publications": 2
@@ -1171,6 +1178,13 @@
       "researchers": [
         "Chen Jiang",
         "Dima Chaar"
+      ],
+      "shared_publications": 2
+    },
+    {
+      "researchers": [
+        "Collette Ncube",
+        "Maria Glymour"
       ],
       "shared_publications": 2
     },
@@ -1456,13 +1470,6 @@
     },
     {
       "researchers": [
-        "Anusha Vable",
-        "Suzanna Martinez"
-      ],
-      "shared_publications": 1
-    },
-    {
-      "researchers": [
         "Ashwin Kotwal",
         "Eleanor Hayes-Larson"
       ],
@@ -1591,13 +1598,6 @@
       "researchers": [
         "Chiung-Yu Huang",
         "Rebecca Graff"
-      ],
-      "shared_publications": 1
-    },
-    {
-      "researchers": [
-        "Collette Ncube",
-        "Maria Glymour"
       ],
       "shared_publications": 1
     },
@@ -4546,6 +4546,37 @@
     },
     {
       "source": "PubMed",
+      "pmid": "43064080",
+      "put_code": "",
+      "title": "Is eligibility for the United States Supplemental Nutrition Assistance Program (SNAP) a reasonable proxy for food insecurity in the absence of validated measures? Examining the validity of using SNAP eligibility to assess food security status in the United States.",
+      "year": 2026,
+      "doi": "10.1016/j.ypmed.2026.108712",
+      "journal": "Preventive medicine",
+      "volume": "",
+      "issue": "",
+      "pages": "108712",
+      "type": "Journal Article",
+      "authors": [
+        "Akiya K",
+        "Irish AM",
+        "Andrysiak NK",
+        "Martinez SM",
+        "Vable AM"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43064080/",
+      "members": [
+        {
+          "name": "Anusha Vable",
+          "match_type": "Author + Wash U match — review recommended"
+        },
+        {
+          "name": "Suzanna Martinez",
+          "match_type": "Author + UCSF match — review recommended"
+        }
+      ]
+    },
+    {
+      "source": "PubMed",
       "pmid": "41984811",
       "put_code": "",
       "title": "Is early childhood education associated with better midlife cognition, especially for children facing socioeconomic marginalization?",
@@ -4744,6 +4775,38 @@
         },
         {
           "name": "Shelli Vodovozov",
+          "match_type": "Author + BU match — review recommended"
+        }
+      ]
+    },
+    {
+      "source": "PubMed",
+      "pmid": "43044078",
+      "put_code": "",
+      "title": "Hypertensive Disorders of Pregnancy and Black-White Racial Disparities in Severe Maternal Morbidity.",
+      "year": 2026,
+      "doi": "10.1097/aog.0000000000006473",
+      "journal": "Obstetrics and gynecology",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "type": "Journal Article",
+      "authors": [
+        "Smith-Webb RS",
+        "Parker SE",
+        "Werler MM",
+        "Yarrington CD",
+        "Glymour MM",
+        "Ncube CN"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43044078/",
+      "members": [
+        {
+          "name": "Collette Ncube",
+          "match_type": "Author + BU match — review recommended"
+        },
+        {
+          "name": "Maria Glymour",
           "match_type": "Author + BU match — review recommended"
         }
       ]
@@ -10511,7 +10574,7 @@
       "volume": "5",
       "issue": "3",
       "pages": "100315",
-      "type": "Journal Article",
+      "type": "Journal Article, Research Support, N.I.H., Extramural, Research Support, U.S. Gov't, P.H.S.",
       "authors": [
         "Chen DM",
         "Dong R",
@@ -11526,7 +11589,7 @@
       "volume": "81",
       "issue": "10",
       "pages": "1098-1099",
-      "type": "Journal Article",
+      "type": "Journal Article, Research Support, Non-U.S. Gov't",
       "authors": [
         "Komura T",
         "Tsugawa Y",
@@ -24663,7 +24726,7 @@
       "orcid": "",
       "affiliation": "Wash U",
       "pubmed_query": "(Vable A[AU]) AND (\"Washington University\"[AD] OR \"St Louis\"[AD] OR \"San Francisco\"[AD] OR \"UCSF\"[AD])",
-      "pubmed_publication_count": 39,
+      "pubmed_publication_count": 40,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -24783,6 +24846,28 @@
             "Vable AM"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/41585505/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + Wash U match — review recommended",
+          "pmid": "43064080",
+          "put_code": "",
+          "title": "Is eligibility for the United States Supplemental Nutrition Assistance Program (SNAP) a reasonable proxy for food insecurity in the absence of validated measures? Examining the validity of using SNAP eligibility to assess food security status in the United States.",
+          "year": 2026,
+          "doi": "10.1016/j.ypmed.2026.108712",
+          "journal": "Preventive medicine",
+          "volume": "",
+          "issue": "",
+          "pages": "108712",
+          "type": "Journal Article",
+          "authors": [
+            "Akiya K",
+            "Irish AM",
+            "Andrysiak NK",
+            "Martinez SM",
+            "Vable AM"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43064080/"
         },
         {
           "source": "PubMed",
@@ -25616,6 +25701,10 @@
           "shared_publications": 2
         },
         {
+          "name": "Suzanna Martinez",
+          "shared_publications": 2
+        },
+        {
           "name": "Tanisha Hill-Jarrett",
           "shared_publications": 2
         },
@@ -25625,10 +25714,6 @@
         },
         {
           "name": "Jacqueline Torres",
-          "shared_publications": 1
-        },
-        {
-          "name": "Suzanna Martinez",
           "shared_publications": 1
         }
       ]
@@ -31295,9 +31380,9 @@
           "year": 2026,
           "doi": "10.1007/s11606-026-10270-4",
           "journal": "Journal of general internal medicine",
-          "volume": "",
-          "issue": "",
-          "pages": "",
+          "volume": "41",
+          "issue": "15",
+          "pages": "4293-4306",
           "type": "Journal Article",
           "authors": [
             "Natsuhara KH",
@@ -56297,7 +56382,7 @@
       "orcid": "",
       "affiliation": "BU",
       "pubmed_query": "(Ncube C[AU]) AND (\"Boston University\"[AD] OR \"Boston Medical Center\"[AD])",
-      "pubmed_publication_count": 30,
+      "pubmed_publication_count": 31,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -56416,6 +56501,29 @@
             "Werler MM"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/42595609/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + BU match — review recommended",
+          "pmid": "43044078",
+          "put_code": "",
+          "title": "Hypertensive Disorders of Pregnancy and Black-White Racial Disparities in Severe Maternal Morbidity.",
+          "year": 2026,
+          "doi": "10.1097/aog.0000000000006473",
+          "journal": "Obstetrics and gynecology",
+          "volume": "",
+          "issue": "",
+          "pages": "",
+          "type": "Journal Article",
+          "authors": [
+            "Smith-Webb RS",
+            "Parker SE",
+            "Werler MM",
+            "Yarrington CD",
+            "Glymour MM",
+            "Ncube CN"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43044078/"
         },
         {
           "source": "PubMed",
@@ -57053,7 +57161,7 @@
       "group_coauthors": [
         {
           "name": "Maria Glymour",
-          "shared_publications": 1
+          "shared_publications": 2
         },
         {
           "name": "Yvette Cozier",
@@ -61279,7 +61387,7 @@
       "orcid": "",
       "affiliation": "USC",
       "pubmed_query": "(Hayes-Larson E[AU]) AND (\"Southern California\"[AD] OR \"Los Angeles\"[AD] OR \"UCLA\"[AD])",
-      "pubmed_publication_count": 62,
+      "pubmed_publication_count": 63,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -61455,6 +61563,38 @@
             "Mayeda ER"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/41589522/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + USC match — review recommended",
+          "pmid": "43053771",
+          "put_code": "",
+          "title": "Relative and absolute exposures in multi-site and multi-cohort research.",
+          "year": 2026,
+          "doi": "10.1093/ajeadv/uuag037",
+          "journal": "AJE advances : research in epidemiology",
+          "volume": "2",
+          "issue": "3",
+          "pages": "uuag037",
+          "type": "Journal Article",
+          "authors": [
+            "Nichols E",
+            "Farina MP",
+            "Gause EL",
+            "Gross AL",
+            "Hayes-Larson E",
+            "Claus Henn B",
+            "Keller KP",
+            "Kezios KL",
+            "Knapp D",
+            "Meijer E",
+            "Szpiro AA",
+            "Weiss J",
+            "Wellenius GA",
+            "Adar SD",
+            "Lee J"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43053771/"
         },
         {
           "source": "PubMed",
@@ -64340,7 +64480,7 @@
           "volume": "81",
           "issue": "10",
           "pages": "1098-1099",
-          "type": "Journal Article",
+          "type": "Journal Article, Research Support, Non-U.S. Gov't",
           "authors": [
             "Komura T",
             "Tsugawa Y",
@@ -82513,7 +82653,7 @@
       "orcid": "",
       "affiliation": "UCSF",
       "pubmed_query": "(de Leon J[AU]) AND (\"San Francisco\"[AD] OR \"UCSF\"[AD])",
-      "pubmed_publication_count": 46,
+      "pubmed_publication_count": 47,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -82634,6 +82774,29 @@
             "Grasso S"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/42416267/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + UCSF match — review recommended",
+          "pmid": "43064872",
+          "put_code": "",
+          "title": "Preparation-need concordance and patient readiness in robot-assisted surgery: a scoping review.",
+          "year": 2026,
+          "doi": "10.1007/s11701-026-04217-4",
+          "journal": "Journal of robotic surgery",
+          "volume": "20",
+          "issue": "1",
+          "pages": "",
+          "type": "Scoping Review, Journal Article, Review",
+          "authors": [
+            "Narvaez RA",
+            "Al-Mahdaly AA",
+            "Topacio R",
+            "Presas H",
+            "Ferrer M",
+            "De Leon J"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43064872/"
         },
         {
           "source": "PubMed",
@@ -92214,7 +92377,7 @@
       "orcid": "",
       "affiliation": "UCSF",
       "pubmed_query": "(Casaletto KB[AU]) AND (\"San Francisco\"[AD] OR \"UCSF\"[AD])",
-      "pubmed_publication_count": 131,
+      "pubmed_publication_count": 133,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -92252,6 +92415,44 @@
             "Paolillo EW"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/41787479/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + UCSF match — review recommended",
+          "pmid": "43046883",
+          "put_code": "",
+          "title": "Sleep regularity associates with brain health in older adults.",
+          "year": 2026,
+          "doi": "10.1002/alz.72009",
+          "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+          "volume": "22",
+          "issue": "11",
+          "pages": "",
+          "type": "Journal Article",
+          "authors": [
+            "Rocha SC",
+            "Callies LS",
+            "Olzinski M",
+            "Chen C",
+            "Diaz VE",
+            "Lo C",
+            "Licata S",
+            "Buxton J",
+            "Pandher N",
+            "Li E",
+            "Yack L",
+            "Coppola Q",
+            "Cobigo Y",
+            "Staffaroni AM",
+            "Rabinovici GD",
+            "Saloner R",
+            "Neylan TC",
+            "Kramer JH",
+            "Walsh CM",
+            "Casaletto KB",
+            "Paolillo EW"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43046883/"
         },
         {
           "source": "PubMed",
@@ -92834,6 +93035,41 @@
             "Casaletto KB"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/42773212/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + UCSF match — review recommended",
+          "pmid": "43038490",
+          "put_code": "",
+          "title": "APOE Genotype and Amyloid PET in People With Mild Cognitive Impairment or Dementia: Results from Clinical Practice.",
+          "year": 2026,
+          "doi": "10.1212/wnl.0000000000218689",
+          "journal": "Neurology",
+          "volume": "107",
+          "issue": "11",
+          "pages": "e218689",
+          "type": "Journal Article, Multicenter Study, Observational Study",
+          "authors": [
+            "Pezzoli S",
+            "Oddi AP",
+            "Blazhenets G",
+            "Castruita PA",
+            "Lin M",
+            "Jonson C",
+            "Allen I",
+            "Casaletto KB",
+            "Hanna L",
+            "March A",
+            "Gatsonis C",
+            "Nudelman K",
+            "Faber K",
+            "Carrillo MC",
+            "Foroud TM",
+            "La Joie R",
+            "Yokoyama JS",
+            "Rabinovici GD"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43038490/"
         },
         {
           "source": "PubMed",
@@ -99179,7 +99415,7 @@
       "orcid": "",
       "affiliation": "UCSF",
       "pubmed_query": "(Yaffe K[AU]) AND (\"San Francisco\"[AD] OR \"UCSF\"[AD])",
-      "pubmed_publication_count": 794,
+      "pubmed_publication_count": 797,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -99329,6 +99565,34 @@
             "Yaffe K"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/42064953/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + UCSF match — review recommended",
+          "pmid": "43046233",
+          "put_code": "",
+          "title": "Sociodemographic and comorbidity factors mediate ethno-racial differences in plasma Alzheimer's disease biomarkers.",
+          "year": 2026,
+          "doi": "10.1186/s13195-026-02156-8",
+          "journal": "Alzheimer's research & therapy",
+          "volume": "18",
+          "issue": "1",
+          "pages": "",
+          "type": "Journal Article",
+          "authors": [
+            "Meeker KL",
+            "Wisch JK",
+            "Petersen ME",
+            "Hall J",
+            "Babulal GM",
+            "Yaffe K",
+            "Rissman RA",
+            "Cohen AD",
+            "O'Bryant SE",
+            "Ances BM",
+            "HABS‐HD Study Team"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43046233/"
         },
         {
           "source": "PubMed",
@@ -99804,6 +100068,31 @@
             "HABS‐HD Study Team"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/42083115/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + UCSF match — review recommended",
+          "pmid": "43040002",
+          "put_code": "",
+          "title": "Multidimensional sleep-wake changes and risk of all-cause and cardiovascular disease mortality in oldest-old women.",
+          "year": 2026,
+          "doi": "10.1038/s43856-026-01789-y",
+          "journal": "Communications medicine",
+          "volume": "6",
+          "issue": "1",
+          "pages": "",
+          "type": "Journal Article",
+          "authors": [
+            "Leng Y",
+            "Milton S",
+            "Yaffe K",
+            "Cavaillès C",
+            "Wallace M",
+            "Ancoli-Israel S",
+            "Ensrud KE",
+            "Stone KL"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43040002/"
         },
         {
           "source": "PubMed",
@@ -100650,6 +100939,36 @@
             "Himali JJ"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/42525904/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + UCSF match — review recommended",
+          "pmid": "43058971",
+          "put_code": "",
+          "title": "Ancestry-specific effects of apolipoprotein E on Alzheimer's disease endophenotypes.",
+          "year": 2026,
+          "doi": "10.1002/alz.71987",
+          "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+          "volume": "22",
+          "issue": "11",
+          "pages": "",
+          "type": "Journal Article",
+          "authors": [
+            "Boeriu AI",
+            "Gu T",
+            "Fulton-Howard B",
+            "Lucero EM",
+            "Garg P",
+            "Sharp AJ",
+            "Shortt JA",
+            "Gignoux CR",
+            "Rajabli F",
+            "Griswold AJ",
+            "Yaffe K",
+            "Andrews SJ",
+            "HABS‐HD Study Team"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43058971/"
         },
         {
           "source": "PubMed",
@@ -121568,7 +121887,7 @@
           "volume": "24",
           "issue": "1",
           "pages": "3263",
-          "type": "Journal Article",
+          "type": "Journal Article, Research Support, N.I.H., Extramural",
           "authors": [
             "Altman E",
             "Schillinger D",
@@ -123506,7 +123825,7 @@
       "orcid": "",
       "affiliation": "BU",
       "pubmed_query": "(Pescador Jimenez M[AU]) AND (\"Boston University\"[AD] OR \"Boston Medical Center\"[AD])",
-      "pubmed_publication_count": 18,
+      "pubmed_publication_count": 19,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -123682,6 +124001,30 @@
             "Pescador Jimenez M"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/42157022/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + BU match — review recommended",
+          "pmid": "43050214",
+          "put_code": "",
+          "title": "Intolerance of Uncertainty Among US and Canadian Young Adults Attending College 1992-2023: A Meta-Analysis.",
+          "year": 2026,
+          "doi": "10.1001/jamapsychiatry.2026.3843",
+          "journal": "JAMA psychiatry",
+          "volume": "",
+          "issue": "",
+          "pages": "",
+          "type": "Journal Article",
+          "authors": [
+            "van Baar JM",
+            "Aimable A",
+            "Teckchandani TA",
+            "Pescador Jimenez MI",
+            "Hong RY",
+            "Carleton RN",
+            "Keyes KM"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43050214/"
         },
         {
           "source": "PubMed",
@@ -124068,7 +124411,7 @@
       "orcid": "",
       "affiliation": "BU",
       "pubmed_query": "(Glymour MM[AU]) AND (\"Boston University\"[AD] OR \"Boston Medical Center\"[AD] OR \"San Francisco\"[AD] OR \"UCSF\"[AD] OR \"Harvard\"[AD] OR \"Brigham\"[AD] OR \"Massachusetts General\"[AD])",
-      "pubmed_publication_count": 460,
+      "pubmed_publication_count": 461,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -124750,6 +125093,29 @@
             "Kezios KL"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/42349519/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + BU match — review recommended",
+          "pmid": "43044078",
+          "put_code": "",
+          "title": "Hypertensive Disorders of Pregnancy and Black-White Racial Disparities in Severe Maternal Morbidity.",
+          "year": 2026,
+          "doi": "10.1097/aog.0000000000006473",
+          "journal": "Obstetrics and gynecology",
+          "volume": "",
+          "issue": "",
+          "pages": "",
+          "type": "Journal Article",
+          "authors": [
+            "Smith-Webb RS",
+            "Parker SE",
+            "Werler MM",
+            "Yarrington CD",
+            "Glymour MM",
+            "Ncube CN"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43044078/"
         },
         {
           "source": "PubMed",
@@ -126963,7 +127329,7 @@
           "volume": "121",
           "issue": "6",
           "pages": "e2313661121",
-          "type": "Journal Article",
+          "type": "Journal Article, Research Support, Non-U.S. Gov't, Research Support, N.I.H., Extramural",
           "authors": [
             "Paglino E",
             "Lundberg DJ",
@@ -127206,7 +127572,7 @@
           "volume": "81",
           "issue": "10",
           "pages": "1098-1099",
-          "type": "Journal Article",
+          "type": "Journal Article, Research Support, Non-U.S. Gov't",
           "authors": [
             "Komura T",
             "Tsugawa Y",
@@ -135541,6 +135907,10 @@
           "shared_publications": 3
         },
         {
+          "name": "Collette Ncube",
+          "shared_publications": 2
+        },
+        {
           "name": "Fan Xia",
           "shared_publications": 2
         },
@@ -135559,10 +135929,6 @@
         {
           "name": "Ryo Ikesu",
           "shared_publications": 2
-        },
-        {
-          "name": "Collette Ncube",
-          "shared_publications": 1
         },
         {
           "name": "David Kapoan",
@@ -136567,7 +136933,7 @@
       "orcid": "",
       "affiliation": "UCSF",
       "pubmed_query": "(Thoma ME[AU]) AND (\"San Francisco\"[AD] OR \"UCSF\"[AD] OR \"University of Maryland\"[AD] OR \"College Park\"[AD])",
-      "pubmed_publication_count": 45,
+      "pubmed_publication_count": 46,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -136635,6 +137001,26 @@
             "Thoma ME"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/43030113/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + UCSF match — review recommended",
+          "pmid": "43057993",
+          "put_code": "",
+          "title": "Self-Reported Need for, Use of, and Barriers to Postpartum Mental Health Treatment.",
+          "year": 2026,
+          "doi": "10.1016/j.whi.2026.10.003",
+          "journal": "Women's health issues : official publication of the Jacobs Institute of Women's Health",
+          "volume": "",
+          "issue": "",
+          "pages": "",
+          "type": "Journal Article",
+          "authors": [
+            "Gourevitch RA",
+            "Pinamang MA",
+            "Thoma ME"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43057993/"
         },
         {
           "source": "PubMed",
@@ -141004,7 +141390,7 @@
       "orcid": "",
       "affiliation": "KPNC",
       "pubmed_query": "(Gilsanz P[AU]) AND (\"Kaiser\"[AD])",
-      "pubmed_publication_count": 135,
+      "pubmed_publication_count": 136,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -141723,6 +142109,37 @@
             "Brennan AT"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/42764447/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + KPNC match — review recommended",
+          "pmid": "43038089",
+          "put_code": "",
+          "title": "Brain predictors of episodic memory change across race/ethnic groups: A machine learning investigation.",
+          "year": 2026,
+          "doi": "10.1037/neu0001138",
+          "journal": "Neuropsychology",
+          "volume": "",
+          "issue": "",
+          "pages": "",
+          "type": "Journal Article",
+          "authors": [
+            "Fletcher E",
+            "Chanti-Ketterl M",
+            "Sarrazin P",
+            "Gavett B",
+            "Farias S",
+            "Zlatar Z",
+            "Sapkota S",
+            "Maillard P",
+            "Barnes L",
+            "Widaman K",
+            "Corrada M",
+            "Gilsanz P",
+            "Whitmer R",
+            "Mungas D"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43038089/"
         },
         {
           "source": "PubMed",
@@ -144736,7 +145153,7 @@
       "orcid": "",
       "affiliation": "BU",
       "pubmed_query": "(\"Ni, Pengsheng\"[FAU]) AND (\"Boston University\"[AD] OR \"Boston Medical Center\"[AD])",
-      "pubmed_publication_count": 159,
+      "pubmed_publication_count": 160,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -144877,6 +145294,35 @@
             "Ryan CM"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/42296002/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + BU match — review recommended",
+          "pmid": "43055676",
+          "put_code": "",
+          "title": "Development of a Comprehensive Pediatric Burn Outcome Measure: The School-Aged Life Impact Recovery Evaluation Instrument.",
+          "year": 2026,
+          "doi": "10.1093/jbcr/irag192",
+          "journal": "Journal of burn care & research : official publication of the American Burn Association",
+          "volume": "",
+          "issue": "",
+          "pages": "",
+          "type": "Journal Article",
+          "authors": [
+            "McGwin M",
+            "Ni P",
+            "McLaughlin S",
+            "McDonough A",
+            "Murphy JM",
+            "Stoddard FJ Jr",
+            "Palmieri T",
+            "Branski L",
+            "Slavin MD",
+            "Schneider JC",
+            "Kazis LE",
+            "Ryan CM"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43055676/"
         },
         {
           "source": "PubMed",
@@ -150673,7 +151119,7 @@
       "orcid": "",
       "affiliation": "King's College London",
       "pubmed_query": "(Hysi PG[AU]) AND (\"King's College London\"[AD] OR \"London\"[AD])",
-      "pubmed_publication_count": 159,
+      "pubmed_publication_count": 161,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -150736,6 +151182,63 @@
         {
           "source": "PubMed",
           "match_type": "Author + King's College London match — review recommended",
+          "pmid": "43067070",
+          "put_code": "",
+          "title": "Uncovering the genetic architecture of optic nerve integrity estimates through genome-wide association study meta-analyses.",
+          "year": 2026,
+          "doi": "10.1016/j.ebiom.2026.106552",
+          "journal": "EBioMedicine",
+          "volume": "134",
+          "issue": "",
+          "pages": "106552",
+          "type": "Journal Article",
+          "authors": [
+            "Aman AM",
+            "Diaz-Torres S",
+            "Sze-Yee Lee S",
+            "Driessen SJ",
+            "de Vries VA",
+            "van der Heide FCT",
+            "Kolovos A",
+            "Schmidt JM",
+            "Marshall HN",
+            "Saleh L",
+            "Schulze A",
+            "Blokland GAM",
+            "Webers CAB",
+            "van der Kallen CJH",
+            "Wesselius A",
+            "Arts ICW",
+            "van Asten F",
+            "Gorski M",
+            "Zimmermann ME",
+            "Stark KJ",
+            "Heid IM",
+            "Young TL",
+            "Pasquale LR",
+            "Segrè AV",
+            "Wiggs JL",
+            "Khawaja AP",
+            "Hewitt AW",
+            "Schuster AK",
+            "Berendschot TTJM",
+            "Thiadens AAHJ",
+            "van Garderen KA",
+            "Klaver CCW",
+            "Hysi PG",
+            "Hammond CJ",
+            "Brandl C",
+            "Craig JE",
+            "Ramdas WD",
+            "MacGregor S",
+            "Mackey DA",
+            "Gharahkhani P"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43067070/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + King's College London match — review recommended",
           "pmid": "41714390",
           "put_code": "",
           "title": "Influence of inflammatory and metabolic factors on keratoconus risk: a causal inference analysis.",
@@ -150768,8 +151271,8 @@
           "year": 2026,
           "doi": "10.1016/j.gim.2026.102750",
           "journal": "Genetics in medicine : official journal of the American College of Medical Genetics",
-          "volume": "",
-          "issue": "",
+          "volume": "29",
+          "issue": "1",
           "pages": "102750",
           "type": "Journal Article",
           "authors": [
@@ -150787,8 +151290,7 @@
             "Aboobakar IF",
             "Segrè AV",
             "Wiggs JL",
-            "UK Biobank Eye",
-            "Vision Consortium, International Glaucoma Genetics Consortium (IGGC)"
+            "UK Biobank Eye and Vision Consortium, International Glaucoma Genetics Consortium"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/42847173/"
         },
@@ -150856,6 +151358,31 @@
             "Gharahkhani P"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/42818461/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + King's College London match — review recommended",
+          "pmid": "43069887",
+          "put_code": "",
+          "title": "Anthropometric traits, intraocular pressure, and glaucoma in the Canadian Longitudinal Study on Aging: a sex-specific Mendelian randomization study.",
+          "year": 2026,
+          "doi": "10.3389/fgene.2026.1855056",
+          "journal": "Frontiers in genetics",
+          "volume": "17",
+          "issue": "",
+          "pages": "1855056",
+          "type": "Journal Article",
+          "authors": [
+            "Bastasic J",
+            "Rakesh M",
+            "Freeman EE",
+            "Tsai MC",
+            "Little J",
+            "Hysi PG",
+            "Burkett KM",
+            "Roy-Gagnon MH"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43069887/"
         },
         {
           "source": "PubMed",
@@ -158571,7 +159098,7 @@
       "orcid": "",
       "affiliation": "UCSF",
       "pubmed_query": "(Graff RE[AU]) AND (\"San Francisco\"[AD] OR \"UCSF\"[AD])",
-      "pubmed_publication_count": 89,
+      "pubmed_publication_count": 90,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -158610,6 +159137,35 @@
         {
           "source": "PubMed",
           "match_type": "Author + UCSF match — review recommended",
+          "pmid": "43066525",
+          "put_code": "",
+          "title": "Pre-Diagnostic Circulating Glycerolipids Are Enriched in Men Who Develop Advanced Prostate Cancer: A Nested Case-Control Study.",
+          "year": 2026,
+          "doi": "10.1002/ijc.70830",
+          "journal": "International journal of cancer",
+          "volume": "",
+          "issue": "",
+          "pages": "",
+          "type": "Journal Article",
+          "authors": [
+            "Graff RE",
+            "Fuller H",
+            "Wilson KM",
+            "Dickerman BA",
+            "Chan JM",
+            "Kantoff PW",
+            "Feng X",
+            "Clish CB",
+            "Vander Heiden MG",
+            "Darst BF",
+            "Ebot EM",
+            "Mucci LA"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43066525/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + UCSF match — review recommended",
           "pmid": "42607142",
           "put_code": "",
           "title": "Postdiagnostic Red Meat, Poultry, and Egg Intake and Risk of Prostate Cancer Progression and Mortality: A Systematic Review.",
@@ -158619,7 +159175,7 @@
           "volume": "216",
           "issue": "6",
           "pages": "780-790",
-          "type": "Journal Article, Systematic Review, Review",
+          "type": "Journal Article, Systematic Review",
           "authors": [
             "Sandhu S",
             "Teshome H",
@@ -159170,7 +159726,7 @@
           "volume": "5",
           "issue": "3",
           "pages": "100315",
-          "type": "Journal Article",
+          "type": "Journal Article, Research Support, N.I.H., Extramural, Research Support, U.S. Gov't, P.H.S.",
           "authors": [
             "Chen DM",
             "Dong R",
@@ -161397,7 +161953,7 @@
       "orcid": "",
       "affiliation": "UCLA",
       "pubmed_query": "(Nianogo RA[AU]) AND (\"Los Angeles\"[AD] OR \"UCLA\"[AD])",
-      "pubmed_publication_count": 69,
+      "pubmed_publication_count": 70,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -161687,6 +162243,37 @@
             "Zhang ZF"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/43018473/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + UCLA match — review recommended",
+          "pmid": "43039659",
+          "put_code": "",
+          "title": "Environmental tobacco smoke and gastric cancer in a Chinese population.",
+          "year": 2026,
+          "doi": "10.1093/ije/dyag244",
+          "journal": "International journal of epidemiology",
+          "volume": "55",
+          "issue": "6",
+          "pages": "",
+          "type": "Journal Article",
+          "authors": [
+            "Wang Y",
+            "Jeong S",
+            "Zhou JY",
+            "Jin ZY",
+            "Liu X",
+            "Hashibe M",
+            "Rao J",
+            "Nianogo RA",
+            "Crespi CM",
+            "Li L",
+            "Mu L",
+            "Wu M",
+            "Zhao JK",
+            "Zhang ZF"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43039659/"
         },
         {
           "source": "PubMed",
@@ -162253,7 +162840,7 @@
           "volume": "8",
           "issue": "3",
           "pages": "",
-          "type": "Editorial, Comment",
+          "type": "Editorial, Research Support, N.I.H., Extramural, Comment",
           "authors": [
             "Thompson CA",
             "Nianogo RA",
@@ -169375,9 +169962,37 @@
       "orcid": "",
       "affiliation": "USC",
       "pubmed_query": "(\"Amin, Suhani\"[FAU]) AND (\"Southern California\"[AD] OR \"Los Angeles\"[AD])",
-      "pubmed_publication_count": 4,
+      "pubmed_publication_count": 5,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
+        {
+          "source": "PubMed",
+          "match_type": "Author + USC match — review recommended",
+          "pmid": "43058951",
+          "put_code": "",
+          "title": "Do Interindividual Differences Matter? Testing Differences in Locus Coeruleus MRI Contrast as a Function of Age, Sex, and Body Mass Index.",
+          "year": 2026,
+          "doi": "10.1111/psyp.70428",
+          "journal": "Psychophysiology",
+          "volume": "63",
+          "issue": "11",
+          "pages": "",
+          "type": "Journal Article",
+          "authors": [
+            "D'Agostini M",
+            "Zhao W",
+            "Dahl MJ",
+            "Wu M",
+            "Ferguson LA",
+            "Amin S",
+            "Choi P",
+            "Jaltare K",
+            "Eich T",
+            "Nation DA",
+            "Mather M"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43058951/"
+        },
         {
           "source": "PubMed",
           "match_type": "Author + USC match — review recommended",
@@ -169516,7 +170131,7 @@
       "orcid": "",
       "affiliation": "UCSF",
       "pubmed_query": "(Martinez SM[AU] OR \"Martinez, Suzanna\"[FAU]) AND (\"San Francisco\"[AD] OR \"UCSF\"[AD])",
-      "pubmed_publication_count": 45,
+      "pubmed_publication_count": 46,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -169547,12 +170162,12 @@
           "match_type": "Author + UCSF match — review recommended",
           "pmid": "42902801",
           "put_code": "",
-          "title": "Multilingual Dementia Training for Paid Caregivers: A RE-AIM Mixed-Methods Evaluation.",
+          "title": "Multilingual dementia training for paid caregivers: a Reach Effectiveness Adoption Implementation Maintenance (RE-AIM) mixed-methods evaluation.",
           "year": 2026,
           "doi": "10.1093/geront/gnag243",
           "journal": "The Gerontologist",
-          "volume": "",
-          "issue": "",
+          "volume": "66",
+          "issue": "12",
           "pages": "",
           "type": "Journal Article",
           "authors": [
@@ -169560,10 +170175,32 @@
             "Pond B",
             "Beld M",
             "Martinez SM",
-            "Vargas KS",
+            "Suarez Vargas K",
             "Neri M"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/42902801/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + UCSF match — review recommended",
+          "pmid": "43064080",
+          "put_code": "",
+          "title": "Is eligibility for the United States Supplemental Nutrition Assistance Program (SNAP) a reasonable proxy for food insecurity in the absence of validated measures? Examining the validity of using SNAP eligibility to assess food security status in the United States.",
+          "year": 2026,
+          "doi": "10.1016/j.ypmed.2026.108712",
+          "journal": "Preventive medicine",
+          "volume": "",
+          "issue": "",
+          "pages": "108712",
+          "type": "Journal Article",
+          "authors": [
+            "Akiya K",
+            "Irish AM",
+            "Andrysiak NK",
+            "Martinez SM",
+            "Vable AM"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43064080/"
         },
         {
           "source": "PubMed",
@@ -170584,7 +171221,7 @@
       "group_coauthors": [
         {
           "name": "Anusha Vable",
-          "shared_publications": 1
+          "shared_publications": 2
         },
         {
           "name": "Maria Glymour",
@@ -172896,7 +173533,7 @@
           "volume": "5",
           "issue": "3",
           "pages": "100315",
-          "type": "Journal Article",
+          "type": "Journal Article, Research Support, N.I.H., Extramural, Research Support, U.S. Gov't, P.H.S.",
           "authors": [
             "Chen DM",
             "Dong R",
@@ -185764,9 +186401,35 @@
       "orcid": "",
       "affiliation": "BU",
       "pubmed_query": "(\"Gifford, Katherine\"[FAU]) AND (\"Boston University\"[AD] OR \"Boston Medical Center\"[AD])",
-      "pubmed_publication_count": 3,
+      "pubmed_publication_count": 4,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
+        {
+          "source": "PubMed",
+          "match_type": "Author + BU match — review recommended",
+          "pmid": "42996176",
+          "put_code": "",
+          "title": "Network representations of digital clock drawings for cognitive impairment detection.",
+          "year": 2026,
+          "doi": "10.64898/2026.10.15.26365699",
+          "journal": "medRxiv : the preprint server for health sciences",
+          "volume": "",
+          "issue": "",
+          "pages": "",
+          "type": "Journal Article, Preprint",
+          "authors": [
+            "Pinheiro A",
+            "Cheng H",
+            "Karjadi C",
+            "Gifford K",
+            "Demissie S",
+            "Lunetta KL",
+            "Liu C",
+            "Au R",
+            "Mohammed S"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42996176/"
+        },
         {
           "source": "PubMed",
           "match_type": "Author + BU match — review recommended",
@@ -186289,9 +186952,31 @@
       "orcid": "",
       "affiliation": "BU",
       "pubmed_query": "(Fox MP[AU]) AND (\"Boston University\"[AD] OR \"Boston Medical Center\"[AD])",
-      "pubmed_publication_count": 296,
+      "pubmed_publication_count": 298,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
+        {
+          "source": "PubMed",
+          "match_type": "Author + BU match — review recommended",
+          "pmid": "43070611",
+          "put_code": "",
+          "title": "What is the key bias that the test-negative design is intended to remove?",
+          "year": 2026,
+          "doi": "10.1097/ede.0000000000002065",
+          "journal": "Epidemiology (Cambridge, Mass.)",
+          "volume": "",
+          "issue": "",
+          "pages": "",
+          "type": "Journal Article",
+          "authors": [
+            "Pearce N",
+            "Cerqueira-Silva T",
+            "Williamson E",
+            "Fox MP",
+            "Vandenbroucke J"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43070611/"
+        },
         {
           "source": "PubMed",
           "match_type": "Author + BU match — review recommended",
@@ -186564,6 +187249,25 @@
             "Maskew M"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/42078192/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + BU match — review recommended",
+          "pmid": "43037921",
+          "put_code": "",
+          "title": "Non differential misclassification does not mean equal predictive values.",
+          "year": 2026,
+          "doi": "10.1007/s10654-026-01482-3",
+          "journal": "European journal of epidemiology",
+          "volume": "",
+          "issue": "",
+          "pages": "",
+          "type": "Journal Article",
+          "authors": [
+            "Fox MP",
+            "Ross RK"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43037921/"
         },
         {
           "source": "PubMed",
