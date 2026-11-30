@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-11-23 20:55 UTC",
+  "generated_at": "2026-11-30 22:00 UTC",
   "group_name": "TIME-AD",
   "researchers_processed": 84,
   "failures": [],
-  "collaboration_count": 505,
+  "collaboration_count": 508,
   "collaborating_pairs": [
     {
       "researchers": [
         "Elizabeth Rose Mayeda",
         "Maria Glymour"
       ],
-      "shared_publications": 76
+      "shared_publications": 77
     },
     {
       "researchers": [
         "Maria Glymour",
         "Paola Gilsanz"
       ],
-      "shared_publications": 59
+      "shared_publications": 60
     },
     {
       "researchers": [
         "Elizabeth Rose Mayeda",
         "Paola Gilsanz"
       ],
-      "shared_publications": 50
+      "shared_publications": 51
     },
     {
       "researchers": [
@@ -63,15 +63,15 @@
     },
     {
       "researchers": [
-        "Felicia Chi",
-        "Stacy Sterling"
+        "Jacqueline Torres",
+        "Maria Glymour"
       ],
-      "shared_publications": 25
+      "shared_publications": 26
     },
     {
       "researchers": [
-        "Jacqueline Torres",
-        "Maria Glymour"
+        "Felicia Chi",
+        "Stacy Sterling"
       ],
       "shared_publications": 25
     },
@@ -127,6 +127,13 @@
     {
       "researchers": [
         "Ashwin Kotwal",
+        "Carla Perissinotto"
+      ],
+      "shared_publications": 19
+    },
+    {
+      "researchers": [
+        "Ashwin Kotwal",
         "Irena Cenzer"
       ],
       "shared_publications": 19
@@ -137,13 +144,6 @@
         "Peter Buto"
       ],
       "shared_publications": 19
-    },
-    {
-      "researchers": [
-        "Ashwin Kotwal",
-        "Carla Perissinotto"
-      ],
-      "shared_publications": 18
     },
     {
       "researchers": [
@@ -350,6 +350,20 @@
     },
     {
       "researchers": [
+        "Elizabeth Rose Mayeda",
+        "Jacqueline Torres"
+      ],
+      "shared_publications": 8
+    },
+    {
+      "researchers": [
+        "Jacqueline Torres",
+        "Paola Gilsanz"
+      ],
+      "shared_publications": 8
+    },
+    {
+      "researchers": [
         "Kaitlin Casaletto",
         "Kristine Yaffe"
       ],
@@ -393,13 +407,6 @@
     {
       "researchers": [
         "Elizabeth Rose Mayeda",
-        "Jacqueline Torres"
-      ],
-      "shared_publications": 7
-    },
-    {
-      "researchers": [
-        "Elizabeth Rose Mayeda",
         "Rebecca Graff"
       ],
       "shared_publications": 7
@@ -408,13 +415,6 @@
       "researchers": [
         "Elizabeth Rose Mayeda",
         "Willa Brenowitz"
-      ],
-      "shared_publications": 7
-    },
-    {
-      "researchers": [
-        "Jacqueline Torres",
-        "Paola Gilsanz"
       ],
       "shared_publications": 7
     },
@@ -1598,6 +1598,13 @@
       "researchers": [
         "Chiung-Yu Huang",
         "Rebecca Graff"
+      ],
+      "shared_publications": 1
+    },
+    {
+      "researchers": [
+        "Collette Ncube",
+        "Koichiro Shiba"
       ],
       "shared_publications": 1
     },
@@ -3001,6 +3008,51 @@
     },
     {
       "source": "PubMed",
+      "pmid": "43103327",
+      "put_code": "",
+      "title": "Lifecourse implications of state-level legal school segregation for cognition among older Black adults.",
+      "year": 2026,
+      "doi": "10.1016/j.socscimed.2026.120097",
+      "journal": "Social science & medicine (1982)",
+      "volume": "413",
+      "issue": "",
+      "pages": "120097",
+      "type": "Journal Article",
+      "authors": [
+        "Gutierrez S",
+        "Whitmer RA",
+        "Thomas MD",
+        "Peterson R",
+        "George KM",
+        "Barnes LL",
+        "Mayeda ER",
+        "Allen IE",
+        "Glymour MM",
+        "Torres JM",
+        "Gilsanz P"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103327/",
+      "members": [
+        {
+          "name": "Elizabeth Rose Mayeda",
+          "match_type": "Author + UCSF match — review recommended"
+        },
+        {
+          "name": "Jacqueline Torres",
+          "match_type": "Author + UCSF match — review recommended"
+        },
+        {
+          "name": "Maria Glymour",
+          "match_type": "Author + BU match — review recommended"
+        },
+        {
+          "name": "Paola Gilsanz",
+          "match_type": "Author + KPNC match — review recommended"
+        }
+      ]
+    },
+    {
+      "source": "PubMed",
       "pmid": "40878756",
       "put_code": "",
       "title": "Independent and joint associations of key social exposome components with cognitive aging: triangulating evidence through cross-national data.",
@@ -4150,9 +4202,9 @@
       "year": 2026,
       "doi": "10.1111/jgs.70631",
       "journal": "Journal of the American Geriatrics Society",
-      "volume": "",
-      "issue": "",
-      "pages": "",
+      "volume": "74",
+      "issue": "11",
+      "pages": "3205-3214",
       "type": "Journal Article",
       "authors": [
         "Omid NBE",
@@ -4552,7 +4604,7 @@
       "year": 2026,
       "doi": "10.1016/j.ypmed.2026.108712",
       "journal": "Preventive medicine",
-      "volume": "",
+      "volume": "215",
       "issue": "",
       "pages": "108712",
       "type": "Journal Article",
@@ -4910,6 +4962,40 @@
         {
           "name": "Jacqueline Torres",
           "match_type": "Author + UCSF match — review recommended"
+        }
+      ]
+    },
+    {
+      "source": "PubMed",
+      "pmid": "43081970",
+      "put_code": "",
+      "title": "Greater Perceived Partner Support Is Associated With Higher Fecundability.",
+      "year": 2026,
+      "doi": "10.1111/ppe.70218",
+      "journal": "Paediatric and perinatal epidemiology",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "type": "Journal Article",
+      "authors": [
+        "Hoffman MN",
+        "Wesselink AK",
+        "Treder KM",
+        "Rothman KJ",
+        "Ncube CN",
+        "Bond JC",
+        "Shiba K",
+        "Wise LA"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43081970/",
+      "members": [
+        {
+          "name": "Collette Ncube",
+          "match_type": "Author + BU match — review recommended"
+        },
+        {
+          "name": "Koichiro Shiba",
+          "match_type": "Author + BU match — review recommended"
         }
       ]
     },
@@ -5540,9 +5626,9 @@
       "year": 2026,
       "doi": "10.1016/j.jadohealth.2026.09.012",
       "journal": "The Journal of adolescent health : official publication of the Society for Adolescent Medicine",
-      "volume": "",
-      "issue": "",
-      "pages": "",
+      "volume": "79",
+      "issue": "6",
+      "pages": "990-998",
       "type": "Journal Article",
       "authors": [
         "Padon AA",
@@ -5666,6 +5752,47 @@
         {
           "name": "Maria Glymour",
           "match_type": "Author + BU match — review recommended"
+        }
+      ]
+    },
+    {
+      "source": "PubMed",
+      "pmid": "43076363",
+      "put_code": "",
+      "title": "Advancing Measurement in Social Connection Research: Aligning Priorities From the Field With Measurement Feasibility.",
+      "year": 2026,
+      "doi": "10.1111/nyas.70462",
+      "journal": "Annals of the New York Academy of Sciences",
+      "volume": "1565",
+      "issue": "1",
+      "pages": "",
+      "type": "Journal Article",
+      "authors": [
+        "Pomeroy ML",
+        "Cudjoe TKM",
+        "Kraft F",
+        "Racoosin J",
+        "Kelly BB",
+        "Eisenstein AR",
+        "Smith ML",
+        "Holt-Lunstad J",
+        "Pantell M",
+        "Dumitriu D",
+        "Ajrouch KJ",
+        "Shoham DA",
+        "Stout NL",
+        "Perissinotto C",
+        "Kotwal AA"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43076363/",
+      "members": [
+        {
+          "name": "Ashwin Kotwal",
+          "match_type": "Author + UCSF match — review recommended"
+        },
+        {
+          "name": "Carla Perissinotto",
+          "match_type": "Author + UCSF match — review recommended"
         }
       ]
     },
@@ -6467,7 +6594,7 @@
       "volume": "104",
       "issue": "7",
       "pages": "e213488",
-      "type": "Journal Article",
+      "type": "Journal Article, Research Support, N.I.H., Extramural",
       "authors": [
         "Rojas-Saunero LP",
         "Zhou Y",
@@ -11046,7 +11173,7 @@
       "volume": "56",
       "issue": "12",
       "pages": "2659-2671",
-      "type": "Journal Article",
+      "type": "Journal Article, Research Support, N.I.H., Extramural, Research Support, Non-U.S. Gov't",
       "authors": [
         "Gorman BR",
         "Voloudakis G",
@@ -24856,7 +24983,7 @@
           "year": 2026,
           "doi": "10.1016/j.ypmed.2026.108712",
           "journal": "Preventive medicine",
-          "volume": "",
+          "volume": "215",
           "issue": "",
           "pages": "108712",
           "type": "Journal Article",
@@ -25724,7 +25851,7 @@
       "orcid": "",
       "affiliation": "UCSF",
       "pubmed_query": "(Kotwal A[AU]) AND (\"San Francisco\"[AD] OR \"UCSF\"[AD])",
-      "pubmed_publication_count": 96,
+      "pubmed_publication_count": 97,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -25929,9 +26056,9 @@
           "year": 2026,
           "doi": "10.1111/jgs.70631",
           "journal": "Journal of the American Geriatrics Society",
-          "volume": "",
-          "issue": "",
-          "pages": "",
+          "volume": "74",
+          "issue": "11",
+          "pages": "3205-3214",
           "type": "Journal Article",
           "authors": [
             "Omid NBE",
@@ -31455,6 +31582,38 @@
             "Kotwal A"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/42080574/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + UCSF match — review recommended",
+          "pmid": "43076363",
+          "put_code": "",
+          "title": "Advancing Measurement in Social Connection Research: Aligning Priorities From the Field With Measurement Feasibility.",
+          "year": 2026,
+          "doi": "10.1111/nyas.70462",
+          "journal": "Annals of the New York Academy of Sciences",
+          "volume": "1565",
+          "issue": "1",
+          "pages": "",
+          "type": "Journal Article",
+          "authors": [
+            "Pomeroy ML",
+            "Cudjoe TKM",
+            "Kraft F",
+            "Racoosin J",
+            "Kelly BB",
+            "Eisenstein AR",
+            "Smith ML",
+            "Holt-Lunstad J",
+            "Pantell M",
+            "Dumitriu D",
+            "Ajrouch KJ",
+            "Shoham DA",
+            "Stout NL",
+            "Perissinotto C",
+            "Kotwal AA"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43076363/"
         },
         {
           "source": "PubMed",
@@ -46836,12 +46995,12 @@
       "other_orcid_works": [],
       "group_coauthors": [
         {
-          "name": "Irena Cenzer",
+          "name": "Carla Perissinotto",
           "shared_publications": 19
         },
         {
-          "name": "Carla Perissinotto",
-          "shared_publications": 18
+          "name": "Irena Cenzer",
+          "shared_publications": 19
         },
         {
           "name": "Jacqueline Torres",
@@ -47381,7 +47540,7 @@
       "orcid": "",
       "affiliation": "UCSF",
       "pubmed_query": "(Perissinotto C[AU]) AND (\"San Francisco\"[AD] OR \"UCSF\"[AD])",
-      "pubmed_publication_count": 46,
+      "pubmed_publication_count": 47,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -47430,6 +47589,38 @@
             "Diefenbach MA"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/42077326/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + UCSF match — review recommended",
+          "pmid": "43076363",
+          "put_code": "",
+          "title": "Advancing Measurement in Social Connection Research: Aligning Priorities From the Field With Measurement Feasibility.",
+          "year": 2026,
+          "doi": "10.1111/nyas.70462",
+          "journal": "Annals of the New York Academy of Sciences",
+          "volume": "1565",
+          "issue": "1",
+          "pages": "",
+          "type": "Journal Article",
+          "authors": [
+            "Pomeroy ML",
+            "Cudjoe TKM",
+            "Kraft F",
+            "Racoosin J",
+            "Kelly BB",
+            "Eisenstein AR",
+            "Smith ML",
+            "Holt-Lunstad J",
+            "Pantell M",
+            "Dumitriu D",
+            "Ajrouch KJ",
+            "Shoham DA",
+            "Stout NL",
+            "Perissinotto C",
+            "Kotwal AA"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43076363/"
         },
         {
           "source": "PubMed",
@@ -48483,7 +48674,7 @@
       "group_coauthors": [
         {
           "name": "Ashwin Kotwal",
-          "shared_publications": 18
+          "shared_publications": 19
         },
         {
           "name": "Irena Cenzer",
@@ -53856,7 +54047,7 @@
           "volume": "80",
           "issue": "2",
           "pages": "",
-          "type": "Journal Article",
+          "type": "Journal Article, Research Support, Non-U.S. Gov't",
           "authors": [
             "Huang MY",
             "Qin J",
@@ -56382,7 +56573,7 @@
       "orcid": "",
       "affiliation": "BU",
       "pubmed_query": "(Ncube C[AU]) AND (\"Boston University\"[AD] OR \"Boston Medical Center\"[AD])",
-      "pubmed_publication_count": 31,
+      "pubmed_publication_count": 32,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -56551,6 +56742,31 @@
             "McCloskey L"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/42661241/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + BU match — review recommended",
+          "pmid": "43081970",
+          "put_code": "",
+          "title": "Greater Perceived Partner Support Is Associated With Higher Fecundability.",
+          "year": 2026,
+          "doi": "10.1111/ppe.70218",
+          "journal": "Paediatric and perinatal epidemiology",
+          "volume": "",
+          "issue": "",
+          "pages": "",
+          "type": "Journal Article",
+          "authors": [
+            "Hoffman MN",
+            "Wesselink AK",
+            "Treder KM",
+            "Rothman KJ",
+            "Ncube CN",
+            "Bond JC",
+            "Shiba K",
+            "Wise LA"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43081970/"
         },
         {
           "source": "PubMed",
@@ -57164,6 +57380,10 @@
           "shared_publications": 2
         },
         {
+          "name": "Koichiro Shiba",
+          "shared_publications": 1
+        },
+        {
           "name": "Yvette Cozier",
           "shared_publications": 1
         },
@@ -57273,12 +57493,12 @@
           "match_type": "Author + KPNC match — review recommended",
           "pmid": "42966476",
           "put_code": "",
-          "title": "Modes of Prenatal Cannabis Use and Gestational Hypertension, Preeclampsia, and Eclampsia.",
+          "title": "Modes of prenatal cannabis use and gestational hypertension, preeclampsia, and eclampsia.",
           "year": 2026,
           "doi": "10.1016/j.ajogmf.2026.102183",
           "journal": "American journal of obstetrics & gynecology MFM",
-          "volume": "",
-          "issue": "",
+          "volume": "9",
+          "issue": "1",
           "pages": "102183",
           "type": "Journal Article",
           "authors": [
@@ -57504,9 +57724,9 @@
           "year": 2026,
           "doi": "10.1016/j.jadohealth.2026.09.012",
           "journal": "The Journal of adolescent health : official publication of the Society for Adolescent Medicine",
-          "volume": "",
-          "issue": "",
-          "pages": "",
+          "volume": "79",
+          "issue": "6",
+          "pages": "990-998",
           "type": "Journal Article",
           "authors": [
             "Padon AA",
@@ -61798,9 +62018,9 @@
           "year": 2026,
           "doi": "10.1177/13872877261491694",
           "journal": "Journal of Alzheimer's disease : JAD",
-          "volume": "",
-          "issue": "",
-          "pages": "13872877261491694",
+          "volume": "114",
+          "issue": "3",
+          "pages": "1085-1094",
           "type": "Journal Article",
           "authors": [
             "Chang VW",
@@ -62238,7 +62458,7 @@
           "volume": "104",
           "issue": "7",
           "pages": "e213488",
-          "type": "Journal Article",
+          "type": "Journal Article, Research Support, N.I.H., Extramural",
           "authors": [
             "Rojas-Saunero LP",
             "Zhou Y",
@@ -63226,7 +63446,7 @@
       "orcid": "",
       "affiliation": "UCSF",
       "pubmed_query": "(Mayeda ER[AU]) AND (\"San Francisco\"[AD] OR \"UCSF\"[AD] OR \"Los Angeles\"[AD] OR \"UCLA\"[AD])",
-      "pubmed_publication_count": 136,
+      "pubmed_publication_count": 137,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -63400,6 +63620,34 @@
             "Ritz B"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/42836749/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + UCSF match — review recommended",
+          "pmid": "43103327",
+          "put_code": "",
+          "title": "Lifecourse implications of state-level legal school segregation for cognition among older Black adults.",
+          "year": 2026,
+          "doi": "10.1016/j.socscimed.2026.120097",
+          "journal": "Social science & medicine (1982)",
+          "volume": "413",
+          "issue": "",
+          "pages": "120097",
+          "type": "Journal Article",
+          "authors": [
+            "Gutierrez S",
+            "Whitmer RA",
+            "Thomas MD",
+            "Peterson R",
+            "George KM",
+            "Barnes LL",
+            "Mayeda ER",
+            "Allen IE",
+            "Glymour MM",
+            "Torres JM",
+            "Gilsanz P"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43103327/"
         },
         {
           "source": "PubMed",
@@ -63924,7 +64172,7 @@
           "volume": "104",
           "issue": "7",
           "pages": "e213488",
-          "type": "Journal Article",
+          "type": "Journal Article, Research Support, N.I.H., Extramural",
           "authors": [
             "Rojas-Saunero LP",
             "Zhou Y",
@@ -66730,11 +66978,11 @@
       "group_coauthors": [
         {
           "name": "Maria Glymour",
-          "shared_publications": 76
+          "shared_publications": 77
         },
         {
           "name": "Paola Gilsanz",
-          "shared_publications": 50
+          "shared_publications": 51
         },
         {
           "name": "Eleanor Hayes-Larson",
@@ -66754,7 +67002,7 @@
         },
         {
           "name": "Jacqueline Torres",
-          "shared_publications": 7
+          "shared_publications": 8
         },
         {
           "name": "Rebecca Graff",
@@ -69202,7 +69450,7 @@
           "volume": "80",
           "issue": "4",
           "pages": "",
-          "type": "Journal Article",
+          "type": "Journal Article, Research Support, N.I.H., Extramural",
           "authors": [
             "Jiang F",
             "Zhao G",
@@ -71859,7 +72107,7 @@
           "volume": "56",
           "issue": "12",
           "pages": "2659-2671",
-          "type": "Journal Article",
+          "type": "Journal Article, Research Support, N.I.H., Extramural, Research Support, Non-U.S. Gov't",
           "authors": [
             "Gorman BR",
             "Voloudakis G",
@@ -74395,9 +74643,9 @@
           "year": 2026,
           "doi": "10.1111/jgs.70631",
           "journal": "Journal of the American Geriatrics Society",
-          "volume": "",
-          "issue": "",
-          "pages": "",
+          "volume": "74",
+          "issue": "11",
+          "pages": "3205-3214",
           "type": "Journal Article",
           "authors": [
             "Omid NBE",
@@ -76493,7 +76741,7 @@
       "orcid": "",
       "affiliation": "UCSF",
       "pubmed_query": "(Torres JM[AU] OR \"Torres, Jacqueline\"[FAU]) AND (\"San Francisco\"[AD] OR \"UCSF\"[AD])",
-      "pubmed_publication_count": 125,
+      "pubmed_publication_count": 126,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -76842,6 +77090,34 @@
             "Eskenazi B"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/40036333/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + UCSF match — review recommended",
+          "pmid": "43103327",
+          "put_code": "",
+          "title": "Lifecourse implications of state-level legal school segregation for cognition among older Black adults.",
+          "year": 2026,
+          "doi": "10.1016/j.socscimed.2026.120097",
+          "journal": "Social science & medicine (1982)",
+          "volume": "413",
+          "issue": "",
+          "pages": "120097",
+          "type": "Journal Article",
+          "authors": [
+            "Gutierrez S",
+            "Whitmer RA",
+            "Thomas MD",
+            "Peterson R",
+            "George KM",
+            "Barnes LL",
+            "Mayeda ER",
+            "Allen IE",
+            "Glymour MM",
+            "Torres JM",
+            "Gilsanz P"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43103327/"
         },
         {
           "source": "PubMed",
@@ -80128,7 +80404,7 @@
       "group_coauthors": [
         {
           "name": "Maria Glymour",
-          "shared_publications": 25
+          "shared_publications": 26
         },
         {
           "name": "Yulin Yang",
@@ -80140,11 +80416,11 @@
         },
         {
           "name": "Elizabeth Rose Mayeda",
-          "shared_publications": 7
+          "shared_publications": 8
         },
         {
           "name": "Paola Gilsanz",
-          "shared_publications": 7
+          "shared_publications": 8
         },
         {
           "name": "Ruijia Chen",
@@ -82787,7 +83063,7 @@
           "volume": "20",
           "issue": "1",
           "pages": "",
-          "type": "Scoping Review, Journal Article, Review",
+          "type": "Journal Article, Scoping Review",
           "authors": [
             "Narvaez RA",
             "Al-Mahdaly AA",
@@ -83369,7 +83645,7 @@
           "volume": "104",
           "issue": "9",
           "pages": "e213556",
-          "type": "Journal Article",
+          "type": "Journal Article, Research Support, N.I.H., Extramural",
           "authors": [
             "Vonk JMJ",
             "Morin BT",
@@ -92377,7 +92653,7 @@
       "orcid": "",
       "affiliation": "UCSF",
       "pubmed_query": "(Casaletto KB[AU]) AND (\"San Francisco\"[AD] OR \"UCSF\"[AD])",
-      "pubmed_publication_count": 133,
+      "pubmed_publication_count": 134,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -92915,6 +93191,39 @@
             "ALLFTD consortium"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/42329632/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + UCSF match — review recommended",
+          "pmid": "43079735",
+          "put_code": "",
+          "title": "Circulating TIMP2 associates with brain health and lifestyle factors.",
+          "year": 2026,
+          "doi": "10.1002/alz.71963",
+          "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+          "volume": "22",
+          "issue": "11",
+          "pages": "",
+          "type": "Journal Article",
+          "authors": [
+            "Paolillo EW",
+            "Petridis SF",
+            "Ferreira AC",
+            "Liu H",
+            "Zhu JD",
+            "Saloner R",
+            "Vandebunte AM",
+            "Cadwallader CJ",
+            "Chen C",
+            "Kramer JH",
+            "Younes K",
+            "Yutsis MV",
+            "Henderson VW",
+            "Bennett DA",
+            "Castellano JM",
+            "Casaletto KB"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43079735/"
         },
         {
           "source": "PubMed",
@@ -97041,9 +97350,38 @@
       "orcid": "",
       "affiliation": "BU",
       "pubmed_query": "(\"Shiba, Koichiro\"[FAU]) AND (\"Boston University\"[AD] OR \"Boston Medical Center\"[AD] OR \"Harvard\"[AD] OR \"Brigham\"[AD] OR \"Massachusetts General\"[AD])",
-      "pubmed_publication_count": 96,
+      "pubmed_publication_count": 98,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
+        {
+          "source": "PubMed",
+          "match_type": "Author + BU match — review recommended",
+          "pmid": "43107336",
+          "put_code": "",
+          "title": "Identifying moderators and characterizing responder subgroups of complementary and integrative health treatment among active-duty service members with chronic pain: A secondary analysis of a quasi-experimental cohort study using a causal forest approach.",
+          "year": 2027,
+          "doi": "10.1016/j.ijnsa.2026.100747",
+          "journal": "International journal of nursing studies advances",
+          "volume": "12",
+          "issue": "",
+          "pages": "100747",
+          "type": "Journal Article",
+          "authors": [
+            "Shimada S",
+            "Wi D",
+            "Flynn DM",
+            "Park C",
+            "Shiba K",
+            "Ledesma S",
+            "Snow TJ",
+            "McQuinn HM",
+            "Li H",
+            "Burke LA",
+            "Kearns NT",
+            "Doorenbos AZ"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43107336/"
+        },
         {
           "source": "PubMed",
           "match_type": "Author + BU match — review recommended",
@@ -97245,6 +97583,31 @@
             "Shiba K"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/41690626/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + BU match — review recommended",
+          "pmid": "43081970",
+          "put_code": "",
+          "title": "Greater Perceived Partner Support Is Associated With Higher Fecundability.",
+          "year": 2026,
+          "doi": "10.1111/ppe.70218",
+          "journal": "Paediatric and perinatal epidemiology",
+          "volume": "",
+          "issue": "",
+          "pages": "",
+          "type": "Journal Article",
+          "authors": [
+            "Hoffman MN",
+            "Wesselink AK",
+            "Treder KM",
+            "Rothman KJ",
+            "Ncube CN",
+            "Bond JC",
+            "Shiba K",
+            "Wise LA"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43081970/"
         },
         {
           "source": "PubMed",
@@ -99396,6 +99759,10 @@
       "other_orcid_works": [],
       "group_coauthors": [
         {
+          "name": "Collette Ncube",
+          "shared_publications": 1
+        },
+        {
           "name": "Jacqueline Torres",
           "shared_publications": 1
         },
@@ -99415,7 +99782,7 @@
       "orcid": "",
       "affiliation": "UCSF",
       "pubmed_query": "(Yaffe K[AU]) AND (\"San Francisco\"[AD] OR \"UCSF\"[AD])",
-      "pubmed_publication_count": 797,
+      "pubmed_publication_count": 799,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -99509,6 +99876,30 @@
             "TRACK-TBI Investigators"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/42539307/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + UCSF match — review recommended",
+          "pmid": "43081779",
+          "put_code": "",
+          "title": "Trajectories of Fasting Blood Glucose and Brain Health in Middle Age.",
+          "year": 2026,
+          "doi": "10.1161/jaha.126.050167",
+          "journal": "Journal of the American Heart Association",
+          "volume": "",
+          "issue": "",
+          "pages": "e050167",
+          "type": "Journal Article",
+          "authors": [
+            "Paradela RS",
+            "Bahorik AL",
+            "Dintica CS",
+            "Launer LJ",
+            "Allen NB",
+            "Carnethon MR",
+            "Yaffe K"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43081779/"
         },
         {
           "source": "PubMed",
@@ -100318,6 +100709,34 @@
         {
           "source": "PubMed",
           "match_type": "Author + UCSF match — review recommended",
+          "pmid": "43101470",
+          "put_code": "",
+          "title": "Integrative Effects of Telomere Length, Epigenetic Age, and Mitochondrial DNA Abundance in Alzheimer Disease.",
+          "year": 2026,
+          "doi": "10.1212/nxg.0000000000200455",
+          "journal": "Neurology. Genetics",
+          "volume": "12",
+          "issue": "6",
+          "pages": "e200455",
+          "type": "Journal Article",
+          "authors": [
+            "Andrews SJ",
+            "Sharma RU",
+            "Mitchell BA",
+            "Tong T",
+            "Bonham LW",
+            "Renton AE",
+            "Zhang X",
+            "Sirota M",
+            "Tosun D",
+            "Yaffe K",
+            "Alzheimer's Disease Neuroimaging Initiative"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43101470/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + UCSF match — review recommended",
           "pmid": "42888952",
           "put_code": "",
           "title": "Integration of neuroimaging signatures of aging and Alzheimer's with fluid biomarkers.",
@@ -100952,7 +101371,7 @@
           "volume": "22",
           "issue": "11",
           "pages": "",
-          "type": "Journal Article",
+          "type": "Journal Article, Observational Study",
           "authors": [
             "Boeriu AI",
             "Gu T",
@@ -102100,7 +102519,7 @@
           "volume": "104",
           "issue": "8",
           "pages": "e213403",
-          "type": "Journal Article",
+          "type": "Journal Article, Research Support, N.I.H., Extramural",
           "authors": [
             "Milton S",
             "Cavaillès C",
@@ -103709,7 +104128,7 @@
           "volume": "17",
           "issue": "6",
           "pages": "e010288",
-          "type": "Journal Article",
+          "type": "Journal Article, Research Support, N.I.H., Extramural, Research Support, Non-U.S. Gov't",
           "authors": [
             "Burke JF",
             "Sussman JB",
@@ -124411,7 +124830,7 @@
       "orcid": "",
       "affiliation": "BU",
       "pubmed_query": "(Glymour MM[AU]) AND (\"Boston University\"[AD] OR \"Boston Medical Center\"[AD] OR \"San Francisco\"[AD] OR \"UCSF\"[AD] OR \"Harvard\"[AD] OR \"Brigham\"[AD] OR \"Massachusetts General\"[AD])",
-      "pubmed_publication_count": 461,
+      "pubmed_publication_count": 462,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -124863,6 +125282,34 @@
             "Vable AM"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/42119717/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + BU match — review recommended",
+          "pmid": "43103327",
+          "put_code": "",
+          "title": "Lifecourse implications of state-level legal school segregation for cognition among older Black adults.",
+          "year": 2026,
+          "doi": "10.1016/j.socscimed.2026.120097",
+          "journal": "Social science & medicine (1982)",
+          "volume": "413",
+          "issue": "",
+          "pages": "120097",
+          "type": "Journal Article",
+          "authors": [
+            "Gutierrez S",
+            "Whitmer RA",
+            "Thomas MD",
+            "Peterson R",
+            "George KM",
+            "Barnes LL",
+            "Mayeda ER",
+            "Allen IE",
+            "Glymour MM",
+            "Torres JM",
+            "Gilsanz P"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43103327/"
         },
         {
           "source": "PubMed",
@@ -135796,11 +136243,11 @@
       "group_coauthors": [
         {
           "name": "Elizabeth Rose Mayeda",
-          "shared_publications": 76
+          "shared_publications": 77
         },
         {
           "name": "Paola Gilsanz",
-          "shared_publications": 59
+          "shared_publications": 60
         },
         {
           "name": "Scott Zimmerman",
@@ -135812,7 +136259,7 @@
         },
         {
           "name": "Jacqueline Torres",
-          "shared_publications": 25
+          "shared_publications": 26
         },
         {
           "name": "Eleanor Hayes-Larson",
@@ -140964,7 +141411,7 @@
           "volume": "104",
           "issue": "7",
           "pages": "e213488",
-          "type": "Journal Article",
+          "type": "Journal Article, Research Support, N.I.H., Extramural",
           "authors": [
             "Rojas-Saunero LP",
             "Zhou Y",
@@ -141390,7 +141837,7 @@
       "orcid": "",
       "affiliation": "KPNC",
       "pubmed_query": "(Gilsanz P[AU]) AND (\"Kaiser\"[AD])",
-      "pubmed_publication_count": 136,
+      "pubmed_publication_count": 137,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -141721,6 +142168,34 @@
             "Farias ST"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/42289977/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + KPNC match — review recommended",
+          "pmid": "43103327",
+          "put_code": "",
+          "title": "Lifecourse implications of state-level legal school segregation for cognition among older Black adults.",
+          "year": 2026,
+          "doi": "10.1016/j.socscimed.2026.120097",
+          "journal": "Social science & medicine (1982)",
+          "volume": "413",
+          "issue": "",
+          "pages": "120097",
+          "type": "Journal Article",
+          "authors": [
+            "Gutierrez S",
+            "Whitmer RA",
+            "Thomas MD",
+            "Peterson R",
+            "George KM",
+            "Barnes LL",
+            "Mayeda ER",
+            "Allen IE",
+            "Glymour MM",
+            "Torres JM",
+            "Gilsanz P"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43103327/"
         },
         {
           "source": "PubMed",
@@ -142732,7 +143207,7 @@
           "volume": "104",
           "issue": "7",
           "pages": "e213488",
-          "type": "Journal Article",
+          "type": "Journal Article, Research Support, N.I.H., Extramural",
           "authors": [
             "Rojas-Saunero LP",
             "Zhou Y",
@@ -145035,11 +145510,11 @@
       "group_coauthors": [
         {
           "name": "Maria Glymour",
-          "shared_publications": 59
+          "shared_publications": 60
         },
         {
           "name": "Elizabeth Rose Mayeda",
-          "shared_publications": 50
+          "shared_publications": 51
         },
         {
           "name": "Eleanor Hayes-Larson",
@@ -145059,7 +145534,7 @@
         },
         {
           "name": "Jacqueline Torres",
-          "shared_publications": 7
+          "shared_publications": 8
         },
         {
           "name": "Catherine Schaefer",
@@ -145195,7 +145670,7 @@
           "volume": "52",
           "issue": "9",
           "pages": "108245",
-          "type": "Journal Article",
+          "type": "Journal Article, Validation Study",
           "authors": [
             "Capell EL",
             "Ni P",
@@ -152064,7 +152539,7 @@
           "volume": "56",
           "issue": "12",
           "pages": "2659-2671",
-          "type": "Journal Article",
+          "type": "Journal Article, Research Support, N.I.H., Extramural, Research Support, Non-U.S. Gov't",
           "authors": [
             "Gorman BR",
             "Voloudakis G",
@@ -162761,7 +163236,7 @@
           "volume": "104",
           "issue": "7",
           "pages": "e213488",
-          "type": "Journal Article",
+          "type": "Journal Article, Research Support, N.I.H., Extramural",
           "authors": [
             "Rojas-Saunero LP",
             "Zhou Y",
@@ -167462,9 +167937,9 @@
           "year": 2026,
           "doi": "10.1016/j.jadohealth.2026.09.012",
           "journal": "The Journal of adolescent health : official publication of the Society for Adolescent Medicine",
-          "volume": "",
-          "issue": "",
-          "pages": "",
+          "volume": "79",
+          "issue": "6",
+          "pages": "990-998",
           "type": "Journal Article",
           "authors": [
             "Padon AA",
@@ -170189,7 +170664,7 @@
           "year": 2026,
           "doi": "10.1016/j.ypmed.2026.108712",
           "journal": "Preventive medicine",
-          "volume": "",
+          "volume": "215",
           "issue": "",
           "pages": "108712",
           "type": "Journal Article",
@@ -170231,7 +170706,7 @@
           "match_type": "Author + UCSF match — review recommended",
           "pmid": "43025605",
           "put_code": "",
-          "title": "A scoping review of food insecurity in U.S. higher education by state's congressional delegation majority.",
+          "title": "A Scoping Review of Food Insecurity in US Higher Education by State's Congressional Delegation Majority.",
           "year": 2026,
           "doi": "10.1016/j.advnut.2026.100771",
           "journal": "Advances in nutrition (Bethesda, Md.)",
@@ -180216,7 +180691,7 @@
       "orcid": "",
       "affiliation": "UW",
       "pubmed_query": "(\"Chen, Yen-Chi\"[FAU]) AND (\"University of Washington\"[AD] OR \"Seattle\"[AD])",
-      "pubmed_publication_count": 24,
+      "pubmed_publication_count": 25,
       "other_orcid_work_count": 0,
       "pubmed_publications": [
         {
@@ -180260,6 +180735,28 @@
             "Lin KZ"
           ],
           "url": "https://pubmed.ncbi.nlm.nih.gov/42038518/"
+        },
+        {
+          "source": "PubMed",
+          "match_type": "Author + UW match — review recommended",
+          "pmid": "43075269",
+          "put_code": "",
+          "title": "Long-term effect estimation when combining clinical trial and observational follow-up datasets.",
+          "year": 2026,
+          "doi": "10.1080/01621459.2025.2526703",
+          "journal": "Journal of the American Statistical Association",
+          "volume": "121",
+          "issue": "553",
+          "pages": "492-501",
+          "type": "Journal Article",
+          "authors": [
+            "Cheng G",
+            "Chen YC",
+            "Unger JM",
+            "Till C",
+            "Zhao YQ"
+          ],
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43075269/"
         },
         {
           "source": "PubMed",
