@@ -33,6 +33,7 @@ jobs:
       - name: Retrieve PubMed and ORCID publications
         env:
           NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
+          CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
         run: python scripts/build_publications.py
 
       - name: Save updated publication files
