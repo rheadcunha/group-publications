@@ -1,85 +1,85 @@
-name,orcid,pubmed_query,affiliation,email,notes
-AJ Rosellini,,"(Rosellini AJ[AU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD])",BU,ajrosell@bu.edu,
-Akhilesh Warty,,"(Warty A[AU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD])",BU,wartyakhilesh@gmail.com,
-Andrew Phillips,,"(""Phillips, Andrew""[FAU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD])",BU,aphil@bu.edu,Common name
-Annie Pederson,,"(Pederson A[AU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD] OR ""San Francisco""[AD] OR ""UCSF""[AD])","BU, UCSF",anniep@bu.edu,
-Anusha Vable,,"(Vable A[AU]) AND (""Washington University""[AD] OR ""St Louis""[AD] OR ""San Francisco""[AD] OR ""UCSF""[AD])",Wash U,vable@wustl.edu,Added prior UCSF affiliation
-Ashwin Kotwal,,"(Kotwal A[AU]) AND (""San Francisco""[AD] OR ""UCSF""[AD])",UCSF,ashwin.kotwal@ucsf.edu,
-Audrey Murchland,,"(Murchland A[AU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD])",BU,audmurch@bu.edu,
-Azuna Sawada,,"(""Sawada, Azuna""[FAU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD])",BU,sawad22a@bu.edu,
-Carla Perissinotto,,"(Perissinotto C[AU]) AND (""San Francisco""[AD] OR ""UCSF""[AD])",UCSF,carla.perissinotto@ucsf.edu,
-Catherine Schaefer,,"(Schaefer C[AU]) AND (""Kaiser""[AD])",KPNC,cathy.schaefer@kp.org,
-Chen Jiang,,"(""Jiang, Chen""[FAU]) AND (""Kaiser""[AD])",KPNC,Chen.X.Jiang@kp.org,Common name
-Chiung-Yu Huang,,"(""Huang, Chiung-Yu""[FAU]) AND (""San Francisco""[AD] OR ""UCSF""[AD])",UCSF,chiungyu.huang@ucsf.edu,Common name; earlier non-UCSF papers will be missed
-Collette Ncube,,"(Ncube C[AU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD])",BU,ncube@bu.edu,
-Cynthia Campbell,,"(Campbell CI[AU]) AND (""Kaiser""[AD])",KPNC,cynthia.i.campbell@kp.org,
-David Kapoan,,"(Kapoan D[AU] OR Kapaon D[AU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD])",BU,dkapaon@bu.edu,"Name spelled Kapoan, email says Kapaon; searching both"
-Dima Chaar,,"(Chaar D[AU]) AND (""Kaiser""[AD])",KP,Dima.L.Chaar@kp.org,
-Eleanor Hayes-Larson,,"(Hayes-Larson E[AU]) AND (""Southern California""[AD] OR ""Los Angeles""[AD] OR ""UCLA""[AD])",USC,hayeslar@usc.edu,Added prior UCLA affiliation
-Elizabeth Rose Mayeda,,"(Mayeda ER[AU]) AND (""San Francisco""[AD] OR ""UCSF""[AD] OR ""Los Angeles""[AD] OR ""UCLA""[AD])",UCSF,er.mayeda@ucsf.edu,Added UCLA affiliation
-Fan Xia,,"(""Xia, Fan""[FAU]) AND (""San Francisco""[AD] OR ""UCSF""[AD])",UCSF,fan.xia@ucsf.edu,Common name
-Fei Jiang,,"(""Jiang, Fei""[FAU]) AND (""San Francisco""[AD] OR ""UCSF""[AD])",UCSF,fei.jiang@ucsf.edu,Common name
-Felicia Chi,,"(Chi FW[AU]) AND (""Kaiser""[AD])",KPNC,felicia.w.chi@kp.org,
-Gina Nam,,"(""Nam, Gina""[FAU]) AND (""Southern California""[AD] OR ""Los Angeles""[AD])",USC,gnam@usc.edu,
-Helene Choquet,,"(Choquet H[AU]) AND (""Kaiser""[AD])",KPNC,helene.choquet@kp.org,
-Irena Cenzer,,"(Cenzer I[AU] OR Stijacic Cenzer I[AU]) AND (""San Francisco""[AD] OR ""UCSF""[AD])",UCSF,Irena.Cenzer@ucsf.edu,Also publishes as Stijacic Cenzer
-Jacqueline Torres,,"(Torres JM[AU] OR ""Torres, Jacqueline""[FAU]) AND (""San Francisco""[AD] OR ""UCSF""[AD])",UCSF,jacqueline.torres@ucsf.edu,
-Jamie Robins,,"(Robins JM[AU]) AND (""Harvard""[AD] OR ""Brigham""[AD] OR ""Massachusetts General""[AD])",Harvard,robins@hsph.harvard.edu,
-Jessica de Leon,,"(de Leon J[AU]) AND (""San Francisco""[AD] OR ""UCSF""[AD])",UCSF,jessica.deleon@ucsf.edu,
-Jilly Hebert,,"(""Hebert, Jilly""[FAU] OR Hebert J[AU]) AND (""Washington University""[AD] OR ""St Louis""[AD])",WashU,hebertj@wustl.edu,Initial search may pick up other J. Heberts at WashU
-Jingxuan Wang,,"(""Wang, Jingxuan""[FAU]) AND (""Harvard""[AD] OR ""Brigham""[AD] OR ""Massachusetts General""[AD])",Harvard,jingxuanwang@hsph.harvard.edu,Common name
-Junxian Liu,,"(""Liu, Junxian""[FAU]) AND (""Southern California""[AD] OR ""Los Angeles""[AD])",USC,liujunxi@usc.edu,Common name
-Justin White,,"(White JS[AU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD] OR ""San Francisco""[AD] OR ""UCSF""[AD])",BU,juswhite@bu.edu,Added prior UCSF affiliation
-Kaitlin Casaletto,,"(Casaletto KB[AU]) AND (""San Francisco""[AD] OR ""UCSF""[AD])",UCSF,kaitlin.casaletto@ucsf.edu,
-Koichiro Shiba,,"(""Shiba, Koichiro""[FAU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD] OR ""Harvard""[AD] OR ""Brigham""[AD] OR ""Massachusetts General""[AD])",BU,kshiba@bu.edu,Added prior Harvard affiliation
-Kristine Yaffe,,"(Yaffe K[AU]) AND (""San Francisco""[AD] OR ""UCSF""[AD])",UCSF,kristine.yaffe@ucsf.edu,
-Laura Schmidt,,"(Schmidt LA[AU] OR ""Schmidt, Laura""[FAU]) AND (""San Francisco""[AD] OR ""UCSF""[AD])",UCSF,laura.schmidt@ucsf.edu,
-Madison Lambert,,"(""Lambert, Madison""[FAU]) AND (""San Francisco""[AD] OR ""UCSF""[AD])",UCSF,madison.lambert@ucsf.edu,
-Maggie Hurley,,"(""Hurley, Maggie""[FAU] OR ""Hurley, Margaret""[FAU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD])",BU,maggiehurley22@gmail.com,Searching Maggie and Margaret
-Marcia Pescador Jimenez,,"(Pescador Jimenez M[AU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD])",BU,jimenezm@bu.edu,
-Maria Glymour,,"(Glymour MM[AU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD] OR ""San Francisco""[AD] OR ""UCSF""[AD] OR ""Harvard""[AD] OR ""Brigham""[AD] OR ""Massachusetts General""[AD])",BU,mglymour@bu.edu,Added prior UCSF and Harvard affiliations
-Marie Laure Charpignon,,"(Charpignon ML[AU]) AND (""Kaiser""[AD] OR ""Massachusetts Institute of Technology""[AD])",KPNC,marie.x.charpignon@kp.org,Added prior MIT affiliation
-Mary Thoma,,"(Thoma ME[AU]) AND (""San Francisco""[AD] OR ""UCSF""[AD] OR ""University of Maryland""[AD] OR ""College Park""[AD])",UCSF,mary.thoma@ucsf.edu,Added prior University of Maryland affiliation
-Minhyuk Choi,,"(""Choi, Minhyuk""[FAU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD] OR ""San Francisco""[AD] OR ""UCSF""[AD])","BU, UCSF",minhyuk.choi@ucsf.edu,
-Muxi Zheng,,"(""Zheng, Muxi""[FAU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD])",BU,muxizh@bu.edu,
-Nancy Donovan,,"(Donovan NJ[AU]) AND (""Harvard""[AD] OR ""Brigham""[AD] OR ""Massachusetts General""[AD])",Harvard,njdonovan@bwh.harvard.edu,
-Paige Wartko,,"(Wartko PD[AU]) AND (""Kaiser""[AD] OR ""University of Washington""[AD] OR ""Seattle""[AD])",KP Washington,Paige.D.Wartko@kp.org,Added University of Washington
-Paloma Rojas-Saunero,,"(Rojas-Saunero LP[AU]) AND (""Los Angeles""[AD] OR ""UCLA""[AD] OR ""Erasmus""[AD] OR ""Rotterdam""[AD])",UCLA,lp.rojassaunero@ucla.edu,Added prior Erasmus MC affiliation
-Paola Gilsanz,,"(Gilsanz P[AU]) AND (""Kaiser""[AD])",KPNC,paola.gilsanz@kp.org,
-Peiyu Yu,,"(""Yu, Peiyu""[FAU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD])",BU,peiyu@bu.edu,
-Pengsheng Ni,,"(""Ni, Pengsheng""[FAU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD])",BU,,No email listed
-Peter Buto,,"(Buto P[AU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD] OR ""San Francisco""[AD] OR ""UCSF""[AD])","BU, UCSF",pbuto@bu.edu,
-Phillip Hwang,,"(""Hwang, Phillip""[FAU] OR Hwang PH[AU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD])",BU,phhwang@bu.edu,
-Pirro Hysi,,"(Hysi PG[AU]) AND (""King's College London""[AD] OR ""London""[AD])",King's College London,pirro.hysi@kcl.ac.uk,
-Rebecca Graff,,"(Graff RE[AU]) AND (""San Francisco""[AD] OR ""UCSF""[AD])",UCSF,rebecca.graff@ucsf.edu,
-Renata Flores,,"(""Flores, Renata""[FAU] OR Flores Romero R[AU] OR Flores-Romero R[AU]) AND (""San Francisco""[AD] OR ""UCSF""[AD])",UCSF,renata.floresromero@ucsf.edu,Email suggests Flores Romero; searching variants
-Rhea Dcunha,,"(Dcunha R[AU] OR D'Cunha R[AU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD])",BU,rheajd@bu.edu,
-Roch Nianogo,,"(Nianogo RA[AU]) AND (""Los Angeles""[AD] OR ""UCLA""[AD])",UCLA,niaroch@ucla.edu,
-Ruijia Chen,,"(""Chen, Ruijia""[FAU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD] OR ""Los Angeles""[AD] OR ""UCLA""[AD])",BU,chenruijia@g.ucla.edu,"Listed BU, email UCLA; searching both"
-Ryo Ikesu,,"(Ikesu R[AU]) AND (""Los Angeles""[AD] OR ""UCLA""[AD])",UCLA,ryoikesu@g.ucla.edu,
-Scott Zimmerman,,"(Zimmerman SC[AU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD] OR ""San Francisco""[AD] OR ""UCSF""[AD])","BU, UCSF",szimm@bu.edu,
-Shelli Vodovozov,,"(Vodovozov S[AU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD])",BU,shelliv@bu.edu,
-Sherry Hou,,"(""Hou, Sherry""[FAU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD])",BU,shou1@bu.edu,"If Sherry is an English name, add the published first name"
-Silvia Miramontes,,"(Miramontes S[AU]) AND (""San Francisco""[AD] OR ""UCSF""[AD])",UCSF,silvia.miramontes@ucsf.edu,
-Stacy Sterling,,"(Sterling SA[AU]) AND (""Kaiser""[AD])",KPNC,stacy.a.sterling@kp.org,
-Suhani Amin,,"(""Amin, Suhani""[FAU]) AND (""Southern California""[AD] OR ""Los Angeles""[AD])",USC,suhaniam@usc.edu,
-Suzanna Martinez,,"(Martinez SM[AU] OR ""Martinez, Suzanna""[FAU]) AND (""San Francisco""[AD] OR ""UCSF""[AD])",UCSF,suzanna.martinez@ucsf.edu,
-Tanisha Hill-Jarrett,,"(Hill-Jarrett TG[AU]) AND (""San Francisco""[AD] OR ""UCSF""[AD])",UCSF,tanisha.hill-jarrett@ucsf.edu,
-Tatiana Padilla,,"(""Padilla, Tatiana""[FAU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD])",BU,padillat@bu.edu,
-Thomas Hoffmann,,"(Hoffmann TJ[AU]) AND (""San Francisco""[AD] OR ""UCSF""[AD])",UCSF,thomas.hoffmann@ucsf.edu,
-Dylan Tran,,"(""Tran, Dylan""[FAU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD])",BU,dttran@bu.edu,Listed as Tran Dylan; assumed first name Dylan
-Travis Meyers,,"(""Meyers, Travis""[FAU] OR ""Myers, Travis""[FAU]) AND (""Kaiser""[AD])",KPNC,Travis.X.Meyers@kp.org,"Listed Myers, email Meyers; searching both"
-Ulli Muench,,"(Muench U[AU]) AND (""San Francisco""[AD] OR ""UCSF""[AD])",UCSF,ulrike.muench@ucsf.edu,
-Willa Brenowitz,,"(Brenowitz WD[AU]) AND (""Kaiser""[AD] OR ""San Francisco""[AD] OR ""UCSF""[AD])",KPCHR,willa.d.brenowitz@kpchr.org,Added prior UCSF affiliation
-Yen-Chi Chen,,"(""Chen, Yen-Chi""[FAU]) AND (""University of Washington""[AD] OR ""Seattle""[AD])",UW,yenchic@uw.edu,Common name
-Yixun Ke,,"(""Ke, Yixun""[FAU]) AND (""Los Angeles""[AD] OR ""UCLA""[AD])",UCLA,ke0601@g.ucla.edu,
-Yulin Hswen,,"(Hswen Y[AU]) AND (""San Francisco""[AD] OR ""UCSF""[AD])",UCSF,yulin.hswen@ucsf.edu,
-Yulin Yang,,"(""Yang, Yulin""[FAU]) AND (""University of South Florida""[AD] OR ""Tampa""[AD] OR ""San Francisco""[AD] OR ""UCSF""[AD])",USF,yulin.yang@ucsf.edu; yulinyang@usf.edu,Common name
-Yusi Chen,,"(""Chen, Yusi""[FAU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD])",BU,yusichen@bu.edu,
-Yvette Cozier,,"(Cozier YC[AU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD])",BU,yvettec@bu.edu,
-Tianyu Liu,,"(""Liu, Tianyu""[FAU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD])",BU,tianyul@bu.edu,Common name
-Kendra Sims,,"(Sims KD[AU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD] OR ""San Francisco""[AD] OR ""UCSF""[AD])",BU,ksims17@bu.edu,Added prior UCSF affiliation
-Katherine Gifford,,"(""Gifford, Katherine""[FAU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD])",BU,kgifford@bu.edu,
-Xumeng Yan,,"(""Yan, Xumeng""[FAU]) AND (""Los Angeles""[AD] OR ""UCLA""[AD])",UCLA,xumengyan@g.ucla.edu,
-Chris Soria,,"(""Soria, Chris""[FAU] OR ""Soria, Christopher""[FAU]) AND (""Berkeley""[AD])",UC Berkeley,chrissoria@berkeley.edu,
-Matt Fox,,"(Fox MP[AU]) AND (""Boston University""[AD] OR ""Boston Medical Center""[AD])",BU,mfox@bu.edu,
+name,orcid,pubmed_query,affiliation,cores
+AJ Rosellini,,Rosellini A[Author] AND (Boston University[Affiliation]),BU,
+Akhilesh Warty,,Warty A[Author] AND (Boston University[Affiliation]),BU,P1 - Alcohol
+Andrew Phillips,,Phillips A[Author] AND (Boston University[Affiliation]),BU,Analytics Core; P4 - Social Isolation
+Annie Pederson,,Pederson A[Author] AND (Boston University[Affiliation] OR University of California San Francisco[Affiliation]),"BU, UCSF",Admin Core; CEC Core; GPD Core; Analytics Core; Maximizing Impacts for Populations core; P1 - Alcohol; P1 - Alcohol (2); P3 - Sensory Impairments; P4 - Social Isolation
+Anusha Vable,,Vable A[Author] AND (Washington University[Affiliation]),WashU,CEC Core; P3 - Sensory Impairments
+Ashwin Kotwal,,Kotwal A[Author] AND (University of California San Francisco[Affiliation]),UCSF,CEC Core; P4 - Social Isolation
+Audrey Murchland,,Murchland A[Author] AND (Boston University[Affiliation]),BU,
+Azuna Sawada,,Sawada A[Author] AND (Boston University[Affiliation]),BU,
+Carla Perissinotto,,Perissinotto C[Author] AND (University of California San Francisco[Affiliation]),UCSF,P4 - Social Isolation
+Catherine Schaefer,,Schaefer C[Author] AND (Kaiser Permanente[Affiliation]),KPNC,CEC Core; P1 - Alcohol; P1 - Alcohol (2); Executive committee
+Chen Jiang,,Jiang Chen[Full Author Name] AND (Kaiser Permanente[Affiliation]),KPNC,P1 - Alcohol (2)
+Chiung-Yu Huang,,Huang Chiung-Yu[Full Author Name] AND (University of California San Francisco[Affiliation]),UCSF,Analytics Core; P3 - Sensory Impairments
+Collette Ncube,,Ncube C[Author] AND (Boston University[Affiliation]),BU,
+Cynthia Campbell,,Campbell C[Author] AND (Kaiser Permanente[Affiliation]),KPNC,P1 - Alcohol; P1 - Alcohol (2)
+David Kapoan,,Kapoan D[Author] AND (Boston University[Affiliation]),BU,GPD Core; P1 - Alcohol
+Dima Chaar,,Chaar D[Author] AND (Kaiser Permanente[Affiliation]),KPNC,P3 - Sensory Impairments
+Eleanor Hayes-Larson,,Hayes-Larson E[Author] AND (University of Southern California[Affiliation]),USC,
+Elizabeth Rose Mayeda,,Mayeda E[Author] AND (University of California San Francisco[Affiliation]),UCSF,Analytics Core; P4 - Social Isolation; Executive committee
+Fan Xia,,Xia Fan[Full Author Name] AND (University of California San Francisco[Affiliation]),UCSF,Analytics Core; P1 - Alcohol (2); P4 - Social Isolation
+Fei Jiang,,Jiang Fei[Full Author Name] AND (University of California San Francisco[Affiliation]),UCSF,Analytics Core
+Felicia Chi,,Chi F[Author] AND (Kaiser Permanente[Affiliation]),KPNC,P1 - Alcohol
+Gina Nam,,Nam Gina[Full Author Name] AND (University of Southern California[Affiliation]),USC,
+Helene Choquet,,Choquet H[Author] AND (Kaiser Permanente[Affiliation]),KPNC,GPD Core; P1 - Alcohol; P3 - Sensory Impairments
+Irena Cenzer,,Cenzer I[Author] AND (University of California San Francisco[Affiliation]),UCSF,P4 - Social Isolation
+Jacqueline Torres,,Torres J[Author] AND (University of California San Francisco[Affiliation]),UCSF,Admin Core; CEC Core; P4 - Social Isolation; Executive committee
+Jamie Robins,,Robins J[Author] AND (Harvard[Affiliation]),Harvard,GPD Core; Analytics Core; P1 - Alcohol; P1 - Alcohol (2)
+Jessica de Leon,,de Leon J[Author] AND (University of California San Francisco[Affiliation]),UCSF,
+Jilly Hebert,,Hebert J[Author] AND (Washington University[Affiliation]),WashU,CEC Core; P1 - Alcohol
+Jingxuan Wang,,Wang Jingxuan[Full Author Name] AND (Harvard[Affiliation]),Harvard,
+Junxian Liu,,Liu Junxian[Full Author Name] AND (University of Southern California[Affiliation]),USC,
+Justin White,,White Justin[Full Author Name] AND (Boston University[Affiliation]),BU,CEC Core; Analytics Core; P1 - Alcohol
+Kaitlin Casaletto,,Casaletto K[Author] AND (University of California San Francisco[Affiliation]),UCSF,CEC Core; P3 - Sensory Impairments; P4 - Social Isolation
+Koichiro Shiba,,Shiba K[Author] AND (Boston University[Affiliation]),BU,Analytics Core; P4 - Social Isolation
+Kristine Yaffe,,Yaffe K[Author] AND (University of California San Francisco[Affiliation]),UCSF,P3 - Sensory Impairments
+Laura Schmidt,,Schmidt L[Author] AND (University of California San Francisco[Affiliation]),UCSF,GPD Core; P1 - Alcohol
+Madison Lambert,,Lambert M[Author] AND (University of California San Francisco[Affiliation]),UCSF,
+Maggie Hurley,,Hurley Maggie[Full Author Name] AND (Boston University[Affiliation]),BU,Maximizing Impacts for Populations core
+Marcia Pescador Jimenez,,Pescador Jimenez M[Author] AND (Boston University[Affiliation]),BU,P3 - Sensory Impairments
+Maria Glymour,,Glymour M[Author] AND (Boston University[Affiliation]),BU,Admin Core; CEC Core; GPD Core; Analytics Core; P1 - Alcohol; P1 - Alcohol (2); P3 - Sensory Impairments; P4 - Social Isolation; Executive committee
+Marie Laure Charpignon,,Charpignon M[Author] AND (Kaiser Permanente[Affiliation]),KPNC,P1 - Alcohol (2)
+Mary Thoma,,Thoma M[Author] AND (University of California San Francisco[Affiliation]),UCSF,
+Minhyuk Choi,,Choi Minhyuk[Full Author Name] AND (Boston University[Affiliation] OR University of California San Francisco[Affiliation]),"BU, UCSF",CEC Core; P1 - Alcohol; P3 - Sensory Impairments
+Muxi Zheng,,Zheng Muxi[Full Author Name] AND (Boston University[Affiliation]),BU,P3 - Sensory Impairments
+Nancy Donovan,,Donovan N[Author] AND (Harvard[Affiliation]),Harvard,P1 - Alcohol (2)
+Paige Wartko,,Wartko P[Author] AND (Kaiser Permanente Washington[Affiliation]),KP Washington,P3 - Sensory Impairments
+Paloma Rojas-Saunero,,Rojas-Saunero P[Author] AND (University of California Los Angeles[Affiliation]),UCLA,
+Paola Gilsanz,,Gilsanz P[Author] AND (Kaiser Permanente[Affiliation]),KPNC,Admin Core; Maximizing Impacts for Populations core; P1 - Alcohol (2); P4 - Social Isolation; Executive committee
+Peiyu Yu,,Yu Peiyu[Full Author Name] AND (Boston University[Affiliation]),BU,GPD Core
+Pengsheng Ni,,Ni Pengsheng[Full Author Name] AND (Boston University[Affiliation]),BU,
+Peter Buto,,Buto P[Author] AND (Boston University[Affiliation] OR University of California San Francisco[Affiliation]),"BU, UCSF",CEC Core; GPD Core; P1 - Alcohol; P1 - Alcohol (2)
+Phillip Hwang,,Hwang Phillip[Full Author Name] AND (Boston University[Affiliation]),BU,P3 - Sensory Impairments
+Pirro Hysi,,Hysi P[Author] AND (King's College London[Affiliation]),King's College London,P3 - Sensory Impairments
+Rebecca Graff,,Graff R[Author] AND (University of California San Francisco[Affiliation]),UCSF,GPD Core; P1 - Alcohol; P1 - Alcohol (2)
+Renata Flores,,Flores R[Author] AND (University of California San Francisco[Affiliation]),UCSF,CEC Core; P4 - Social Isolation
+Rhea Dcunha,,Dcunha R[Author] AND (Boston University[Affiliation]),BU,P3 - Sensory Impairments
+Roch Nianogo,,Nianogo R[Author] AND (University of California Los Angeles[Affiliation]),UCLA,GPD Core; Analytics Core; P3 - Sensory Impairments; P4 - Social Isolation
+Ruijia Chen,,Chen Ruijia[Full Author Name] AND (Boston University[Affiliation]),BU,CEC Core; P4 - Social Isolation
+Ryo Ikesu,,Ikesu R[Author] AND (University of California Los Angeles[Affiliation]),UCLA,Analytics Core; P4 - Social Isolation
+Scott Zimmerman,,Zimmerman S[Author] AND (Boston University[Affiliation] OR University of California San Francisco[Affiliation]),"BU, UCSF",CEC Core; Analytics Core; P1 - Alcohol; P3 - Sensory Impairments
+Shelli Vodovozov,,Vodovozov S[Author] AND (Boston University[Affiliation]),BU,Admin Core; CEC Core; GPD Core; Analytics Core; Maximizing Impacts for Populations core; P1 - Alcohol; P1 - Alcohol (2); P3 - Sensory Impairments; P4 - Social Isolation; Executive committee
+Sherry Hou,,Hou Sherry[Full Author Name] AND (Boston University[Affiliation]),BU,
+Silvia Miramontes,,Miramontes S[Author] AND (University of California San Francisco[Affiliation]),UCSF,
+Stacy Sterling,,Sterling S[Author] AND (Kaiser Permanente[Affiliation]),KPNC,P1 - Alcohol
+Suhani Amin,,Amin S[Author] AND (University of Southern California[Affiliation]),USC,
+Suzanna Martinez,,Martinez S[Author] AND (University of California San Francisco[Affiliation]),UCSF,P1 - Alcohol
+Tanisha Hill-Jarrett,,Hill-Jarrett T[Author] AND (University of California San Francisco[Affiliation]),UCSF,CEC Core; P1 - Alcohol (2); P4 - Social Isolation
+Tatiana Padilla,,Padilla T[Author] AND (Boston University[Affiliation]),BU,
+Thomas Hoffmann,,Hoffmann T[Author] AND (University of California San Francisco[Affiliation]),UCSF,GPD Core; Maximizing Impacts for Populations core; P3 - Sensory Impairments
+Dylan Tran,,Tran D[Author] AND (Boston University[Affiliation]),BU,Analytics Core; P4 - Social Isolation
+Travis Myers,,Myers T[Author] AND (Kaiser Permanente[Affiliation]),KPNC,P1 - Alcohol (2)
+Ulli Muench,,Muench U[Author] AND (University of California San Francisco[Affiliation]),UCSF,GPD Core; P1 - Alcohol (2)
+Willa Brenowitz,,Brenowitz W[Author] AND (Kaiser Permanente[Affiliation]),KPCHR,GPD Core; P3 - Sensory Impairments; P4 - Social Isolation; Executive committee
+Yen-Chi Chen,,Chen Yen-Chi[Full Author Name] AND (University of Washington[Affiliation]),UW,Analytics Core
+Yixun Ke,,Ke Yixun[Full Author Name] AND (University of California Los Angeles[Affiliation]),UCLA,P3 - Sensory Impairments
+Yulin Hswen,,Hswen Y[Author] AND (University of California San Francisco[Affiliation]),UCSF,Maximizing Impacts for Populations core; P3 - Sensory Impairments
+Yulin Yang,,Yang Yulin[Full Author Name] AND (University of South Florida[Affiliation] OR University of California San Francisco[Affiliation]),USF,P1 - Alcohol (2); P4 - Social Isolation
+Yusi Chen,,Chen Yusi[Full Author Name] AND (Boston University[Affiliation]),BU,
+Yvette Cozier,,Cozier Y[Author] AND (Boston University[Affiliation]),BU,Maximizing Impacts for Populations core; P1 - Alcohol; P1 - Alcohol (2); Executive committee
+Tianyu Liu,,Liu Tianyu[Full Author Name] AND (Boston University[Affiliation]),BU,
+Kendra Sims,,Sims K[Author] AND (Boston University[Affiliation]),BU,
+Katherine Gifford,,Gifford K[Author] AND (Boston University[Affiliation]),BU,
+Xumeng Yan,,Yan Xumeng[Full Author Name] AND (University of California Los Angeles[Affiliation]),UCLA,
+Chris Soria,,Soria C[Author] AND (University of California Berkeley[Affiliation]),UC Berkeley,
+Matt Fox,,Fox Matt[Full Author Name] AND (Boston University[Affiliation]),BU,
