@@ -1,1 +1,85 @@
-
+name,orcid,pubmed_query,affiliation,cores
+AJ Rosellini,0000-0002-8385-8621,Rosellini A[Author] AND (Boston University[Affiliation]),BU,
+Akhilesh Warty,,Warty A[Author] AND (Boston University[Affiliation]),BU,P1 - Alcohol
+Andrew Phillips,0000-0003-2384-4807,Phillips A[Author] AND (Boston University[Affiliation]),BU,Analytics Core; P4 - Social Isolation
+Annie Pederson,0009-0009-0441-7392,Pederson A[Author] AND (Boston University[Affiliation] OR University of California San Francisco[Affiliation]),"BU, UCSF",Admin Core; CEC Core; GPD Core; Analytics Core; Maximizing Impacts for Populations core; P1 - Alcohol; P2 - Depression and Chronic Pain; P3 - Sensory Impairments; P4 - Social Isolation
+Anusha Vable,0000-0002-2202-0294,Vable A[Author] AND (Washington University[Affiliation]),WashU,CEC Core; P3 - Sensory Impairments
+Ashwin Kotwal,0000-0002-6137-8512,Kotwal A[Author] AND (University of California San Francisco[Affiliation]),UCSF,CEC Core; P4 - Social Isolation
+Audrey Murchland,0000-0001-6710-1605,Murchland A[Author] AND (Boston University[Affiliation]),BU,
+Azuna Sawada,0009-0005-6411-4546,Sawada A[Author] AND (Boston University[Affiliation]),BU,
+Carla Perissinotto,0000-0002-2754-8450,Perissinotto C[Author] AND (University of California San Francisco[Affiliation]),UCSF,P4 - Social Isolation
+Catherine Schaefer,0000-0003-2644-055X,Schaefer C[Author] AND (Kaiser Permanente[Affiliation]),KPNC,CEC Core; P1 - Alcohol; P2 - Depression and Chronic Pain; Executive committee
+Chen Jiang,0000-0002-0336-4518,Jiang Chen[Full Author Name] AND (Kaiser Permanente[Affiliation]),KPNC,P2 - Depression and Chronic Pain
+Chiung-Yu Huang,0000-0003-2313-3562,Huang Chiung-Yu[Full Author Name] AND (University of California San Francisco[Affiliation]),UCSF,Analytics Core; P3 - Sensory Impairments
+Collette Ncube,0000-0002-0661-9926,Ncube C[Author] AND (Boston University[Affiliation]),BU,
+Cynthia Campbell,0000-0003-1019-5852,Campbell C[Author] AND (Kaiser Permanente[Affiliation]),KPNC,P1 - Alcohol; P2 - Depression and Chronic Pain
+David Kapaon,0000-0003-0362-8146,Kapaon D[Author] AND (Boston University[Affiliation]),BU,GPD Core; P1 - Alcohol
+Dima Chaar,0000-0001-6755-0179,Chaar D[Author] AND (Kaiser Permanente[Affiliation]),KPNC,P3 - Sensory Impairments
+Eleanor Hayes-Larson,0000-0001-8299-2389,Hayes-Larson E[Author] AND (University of Southern California[Affiliation]),USC,
+Elizabeth Rose Mayeda,0000-0002-6326-0163,Mayeda E[Author] AND (University of California San Francisco[Affiliation]),UCSF,Analytics Core; P4 - Social Isolation; Executive committee
+Fan Xia,0000-0002-2435-794X,Xia Fan[Full Author Name] AND (University of California San Francisco[Affiliation]),UCSF,Analytics Core; P2 - Depression and Chronic Pain; P4 - Social Isolation
+Fei Jiang,,Jiang Fei[Full Author Name] AND (University of California San Francisco[Affiliation]),UCSF,Analytics Core
+Felicia Chi,0000-0001-8191-9622,Chi F[Author] AND (Kaiser Permanente[Affiliation]),KPNC,P1 - Alcohol
+Gina Nam,,Nam Gina[Full Author Name] AND (University of Southern California[Affiliation]),USC,
+Helene Choquet,0000-0001-9839-8667,Choquet H[Author] AND (Kaiser Permanente[Affiliation]),KPNC,GPD Core; P1 - Alcohol; P3 - Sensory Impairments
+Irena Cenzer,0000-0002-5839-1070,Cenzer I[Author] AND (University of California San Francisco[Affiliation]),UCSF,P4 - Social Isolation
+Jacqueline Torres,0000-0002-1579-6107,Torres J[Author] AND (University of California San Francisco[Affiliation]),UCSF,Admin Core; CEC Core; P4 - Social Isolation; Executive committee
+Jamie Robins,0000-0001-6609-209X,Robins J[Author] AND (Harvard[Affiliation]),Harvard,GPD Core; Analytics Core; P1 - Alcohol; P2 - Depression and Chronic Pain
+Jessica de Leon,,de Leon J[Author] AND (University of California San Francisco[Affiliation]),UCSF,
+Jilly Hebert,0000-0003-4893-8287,Hebert J[Author] AND (Washington University[Affiliation]),WashU,CEC Core; P1 - Alcohol
+Jingxuan Wang,,Wang Jingxuan[Full Author Name] AND (Harvard[Affiliation]),Harvard,
+Junxian Liu,0000-0003-1104-9056,Liu Junxian[Full Author Name] AND (University of Southern California[Affiliation]),USC,
+Justin White,0000-0002-3388-9569,White Justin[Full Author Name] AND (Boston University[Affiliation]),BU,CEC Core; Analytics Core; P1 - Alcohol
+Kaitlin Casaletto,0000-0001-5000-7604,Casaletto K[Author] AND (University of California San Francisco[Affiliation]),UCSF,CEC Core; P3 - Sensory Impairments; P4 - Social Isolation
+Koichiro Shiba,0000-0001-7956-6485,Shiba K[Author] AND (Boston University[Affiliation]),BU,Analytics Core; P4 - Social Isolation
+Kristine Yaffe,0000-0003-0919-3825,Yaffe K[Author] AND (University of California San Francisco[Affiliation]),UCSF,P3 - Sensory Impairments
+Laura Schmidt,0000-0003-4346-7260,Schmidt L[Author] AND (University of California San Francisco[Affiliation]),UCSF,GPD Core; P1 - Alcohol
+Madison Lambert,0000-0003-0439-402X,Lambert M[Author] AND (University of California San Francisco[Affiliation]),UCSF,
+Maggie Hurley,,Hurley Maggie[Full Author Name] AND (Boston University[Affiliation]),BU,Maximizing Impacts for Populations core
+Marcia Pescador Jimenez,0000-0001-5240-7898,Pescador Jimenez M[Author] AND (Boston University[Affiliation]),BU,P3 - Sensory Impairments
+Maria Glymour,0000-0001-9644-3081,Glymour M[Author] AND (Boston University[Affiliation]),BU,Admin Core; CEC Core; GPD Core; Analytics Core; P1 - Alcohol; P2 - Depression and Chronic Pain; P3 - Sensory Impairments; P4 - Social Isolation; Executive committee
+Marie Laure Charpignon,0000-0002-5786-2627,Charpignon M[Author] AND (Kaiser Permanente[Affiliation]),KPNC,P2 - Depression and Chronic Pain
+Mary Thoma,0000-0002-6856-9282,Thoma M[Author] AND (University of California San Francisco[Affiliation]),UCSF,
+Minhyuk Choi,0009-0000-6658-5054,Choi Minhyuk[Full Author Name] AND (Boston University[Affiliation] OR University of California San Francisco[Affiliation]),"BU, UCSF",CEC Core; P1 - Alcohol; P3 - Sensory Impairments
+Muxi Zheng,0009-0000-2692-8470,Zheng Muxi[Full Author Name] AND (Boston University[Affiliation]),BU,P3 - Sensory Impairments
+Nancy Donovan,0000-0002-6328-1589,Donovan N[Author] AND (Harvard[Affiliation]),Harvard,P2 - Depression and Chronic Pain
+Paige Wartko,0000-0003-0087-3429,Wartko P[Author] AND (Kaiser Permanente Washington[Affiliation]),KP Washington,P3 - Sensory Impairments
+Paloma Rojas-Saunero,0000-0002-0875-5737,Rojas-Saunero P[Author] AND (University of California Los Angeles[Affiliation]),UCLA,
+Paola Gilsanz,0000-0002-7635-381X,Gilsanz P[Author] AND (Kaiser Permanente[Affiliation]),KPNC,Admin Core; Maximizing Impacts for Populations core; P2 - Depression and Chronic Pain; P4 - Social Isolation; Executive committee
+Peiyu Yu,,Yu Peiyu[Full Author Name] AND (Boston University[Affiliation]),BU,GPD Core
+Pengsheng Ni,0000-0003-1774-2185,Ni Pengsheng[Full Author Name] AND (Boston University[Affiliation]),BU,
+Peter Buto,0000-0001-5052-6009,Buto P[Author] AND (Boston University[Affiliation] OR University of California San Francisco[Affiliation]),"BU, UCSF",CEC Core; GPD Core; P1 - Alcohol; P2 - Depression and Chronic Pain
+Phillip Hwang,0000-0001-6780-6808,Hwang Phillip[Full Author Name] AND (Boston University[Affiliation]),BU,P3 - Sensory Impairments
+Pirro Hysi,0000-0001-5752-2510,Hysi P[Author] AND (King's College London[Affiliation]),King's College London,P3 - Sensory Impairments
+Rebecca Graff,0000-0003-0316-8303,Graff R[Author] AND (University of California San Francisco[Affiliation]),UCSF,GPD Core; P1 - Alcohol; P2 - Depression and Chronic Pain
+Renata Flores,0000-0002-9947-7006,Flores R[Author] AND (University of California San Francisco[Affiliation]),UCSF,CEC Core; P4 - Social Isolation
+Rhea Dcunha,0009-0002-9601-9162,Dcunha R[Author] AND (Boston University[Affiliation]),BU,P3 - Sensory Impairments
+Roch Nianogo,0000-0001-5932-6169,Nianogo R[Author] AND (University of California Los Angeles[Affiliation]),UCLA,GPD Core; Analytics Core; P3 - Sensory Impairments; P4 - Social Isolation
+Ruijia Chen,0000-0002-2759-9290,Chen Ruijia[Full Author Name] AND (Boston University[Affiliation]),BU,CEC Core; P4 - Social Isolation
+Ryo Ikesu,0000-0002-9967-8967,Ikesu R[Author] AND (University of California Los Angeles[Affiliation]),UCLA,Analytics Core; P4 - Social Isolation
+Scott Zimmerman,0000-0002-4431-6520,Zimmerman S[Author] AND (Boston University[Affiliation] OR University of California San Francisco[Affiliation]),"BU, UCSF",CEC Core; Analytics Core; P1 - Alcohol; P3 - Sensory Impairments
+Shelli Vodovozov,0009-0003-8199-8852,Vodovozov S[Author] AND (Boston University[Affiliation]),BU,Admin Core; CEC Core; GPD Core; Analytics Core; Maximizing Impacts for Populations core; P1 - Alcohol; P2 - Depression and Chronic Pain; P3 - Sensory Impairments; P4 - Social Isolation; Executive committee
+Sherry Hou,,Hou Sherry[Full Author Name] AND (Boston University[Affiliation]),BU,
+Silvia Miramontes,0000-0001-5805-0500,Miramontes S[Author] AND (University of California San Francisco[Affiliation]),UCSF,
+Stacy Sterling,0000-0002-6987-8423,Sterling S[Author] AND (Kaiser Permanente[Affiliation]),KPNC,P1 - Alcohol
+Suhani Amin,0000-0003-3780-8102,Amin S[Author] AND (University of Southern California[Affiliation]),USC,
+Suzanna Martinez,0000-0001-7864-1391,Martinez S[Author] AND (University of California San Francisco[Affiliation]),UCSF,P1 - Alcohol
+Tanisha Hill-Jarrett,0000-0002-6924-0702,Hill-Jarrett T[Author] AND (University of California San Francisco[Affiliation]),UCSF,CEC Core; P2 - Depression and Chronic Pain; P4 - Social Isolation
+Tatiana Padilla,0000-0003-3881-8396,Padilla T[Author] AND (Boston University[Affiliation]),BU,
+Thomas Hoffmann,0000-0001-6893-4449,Hoffmann T[Author] AND (University of California San Francisco[Affiliation]),UCSF,GPD Core; Maximizing Impacts for Populations core; P3 - Sensory Impairments
+Dylan Tran,,Tran D[Author] AND (Boston University[Affiliation]),BU,Analytics Core; P4 - Social Isolation
+Travis Myers,0000-0002-4770-1408,Myers T[Author] AND (Kaiser Permanente[Affiliation]),KPNC,P2 - Depression and Chronic Pain
+Ulli Muench,0000-0003-0754-664X,Muench U[Author] AND (University of California San Francisco[Affiliation]),UCSF,GPD Core; P2 - Depression and Chronic Pain
+Willa Brenowitz,0000-0002-0902-6720,Brenowitz W[Author] AND (Kaiser Permanente[Affiliation]),KPCHR,GPD Core; P3 - Sensory Impairments; P4 - Social Isolation; Executive committee
+Yen-Chi Chen,0000-0002-4485-306X,Chen Yen-Chi[Full Author Name] AND (University of Washington[Affiliation]),UW,Analytics Core
+Yixun Ke,0009-0006-3447-1638,Ke Yixun[Full Author Name] AND (University of California Los Angeles[Affiliation]),UCLA,P3 - Sensory Impairments
+Yulin Hswen,0000-0003-3203-1322,Hswen Y[Author] AND (University of California San Francisco[Affiliation]),UCSF,Maximizing Impacts for Populations core; P3 - Sensory Impairments
+Yulin Yang,0000-0002-6662-1198,Yang Yulin[Full Author Name] AND (University of South Florida[Affiliation] OR University of California San Francisco[Affiliation]),USF,P2 - Depression and Chronic Pain; P4 - Social Isolation
+Yusi Chen,0000-0001-6968-4664,Chen Yusi[Full Author Name] AND (Boston University[Affiliation]),BU,
+Yvette Cozier,0000-0003-0625-7256,Cozier Y[Author] AND (Boston University[Affiliation]),BU,Maximizing Impacts for Populations core; P1 - Alcohol; P2 - Depression and Chronic Pain; Executive committee
+Tianyu Liu,,Liu Tianyu[Full Author Name] AND (Boston University[Affiliation]),BU,
+Kendra Sims,0000-0002-6740-3002,Sims K[Author] AND (Boston University[Affiliation]),BU,
+Katherine Gifford,0000-0001-6232-9408,Gifford K[Author] AND (Boston University[Affiliation]),BU,
+Xumeng Yan,,Yan Xumeng[Full Author Name] AND (University of California Los Angeles[Affiliation]),UCLA,
+Chris Soria,0009-0007-3558-5896,Soria C[Author] AND (University of California Berkeley[Affiliation]),UC Berkeley,
+Matt Fox,0000-0001-9887-0634,Fox M[Author] AND (Boston University[Affiliation]),BU,
