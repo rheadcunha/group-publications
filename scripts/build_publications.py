@@ -6,13 +6,18 @@ merges duplicates across sources and across members, and writes:
 
     docs/publications-by-researcher.json   machine-readable data
     docs/index.html                        interactive page (search, filters,
-                                           collaboration network, CSV export)
+                                           collaboration network, grant section, CSV export)
+
+Papers mentioning the grant (GRANT_NUMBER) are found in six places: the PubMed grant field,
+NIH RePORTER, PubMed Central full text, Europe PMC (acknowledgments, funding, full text,
+preprints), Crossref publisher funding data, and OpenAlex funding data and full text.
 
 Usage
     python scripts/build_publications.py                  # full build
     python scripts/build_publications.py --only glymour   # quick test on a few members
     python scripts/build_publications.py --render-only    # rebuild the page from the existing JSON
     python scripts/build_publications.py --skip-orcid     # PubMed only
+    python scripts/build_publications.py --skip-grant     # skip the grant-acknowledgment search
 
 Environment variables
     CONTACT_EMAIL   required for PubMed: NCBI asks every tool to send a contact address
@@ -58,9 +63,22 @@ DEFAULT_OUTPUT_DIR = ROOT / "docs"
 TEMPLATE_PATH = Path(__file__).with_name("page_template.html")
 JSON_NAME = "publications-by-researcher.json"
 HTML_NAME = "index.html"
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 
 GROUP_NAME = "TIME-AD"
+
+# Publications that acknowledge this grant get their own section on the page.
+# Use the core project number (no year or suffix): P01AG082653-01A1 → P01AG082653.
+GRANT_NUMBER = "P01AG082653"
+REPORTER_API = "https://api.reporter.nih.gov/v2/publications/search"
+EUROPEPMC_API = "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
+CROSSREF_API = "https://api.crossref.org/works"
+OPENALEX_API = "https://api.openalex.org/works"
+
+# Fixes for core/project names coming from the roster.
+CORE_RENAMES = {
+    "P1 - Alcohol (2)": "P2 - Depression and Chronic Pain",
+}
 CONTACT_EMAIL = os.environ.get("CONTACT_EMAIL", "").strip()
 
 ORCID_API = "https://pub.orcid.org/v3.0"
@@ -83,6 +101,14 @@ EVIDENCE_ORCID_PUBMED = "orcid_pubmed"         # PubMed record carries the membe
 EVIDENCE_ORCID_PROFILE = "orcid_profile"       # work is on the member's public ORCID profile
 EVIDENCE_AFFILIATION = "affiliation_search"    # name + affiliation query only: needs review
 HIGH_CONFIDENCE = {EVIDENCE_ORCID_PUBMED, EVIDENCE_ORCID_PROFILE}
+
+# Where a grant acknowledgment was found.
+GRANT_PUBMED = "pubmed_grant_field"     # grant number listed in the PubMed record
+GRANT_REPORTER = "nih_reporter"         # NIH RePORTER links the paper to the grant
+GRANT_PMC = "pmc_full_text"             # grant number appears in the PMC full text (e.g. acknowledgments)
+GRANT_EUROPEPMC = "europe_pmc"          # Europe PMC: grant list, acknowledgments or full text (includes preprints)
+GRANT_CROSSREF = "crossref"             # publisher-supplied funder/award metadata in Crossref
+GRANT_OPENALEX = "openalex"             # OpenAlex funding metadata or full text
 
 ORCID_PATTERN = re.compile(r"\d{4}-\d{4}-\d{4}-\d{3}[\dX]")
 
@@ -227,7 +253,11 @@ def read_roster(path: Path) -> list[Researcher]:
             if slug_counts[slug] > 1:
                 slug = f"{slug}-{slug_counts[slug]}"
 
-            cores = [c.strip() for c in re.split(r"[;|]", row.get("cores", "")) if c.strip()]
+            cores = [
+                CORE_RENAMES.get(c.strip(), c.strip())
+                for c in re.split(r"[;|]", row.get("cores", ""))
+                if c.strip()
+            ]
             researchers.append(Researcher(
                 name=name,
                 slug=slug,
@@ -337,7 +367,7 @@ def make_session() -> requests.Session:
         status_forcelist=(429, 500, 502, 503, 504),
         allowed_methods=("GET",),
     )
-    session.mount("https://", HTTPAdapter(max_retries=retry))
+    session.mount("https://", HTTPAdapter(max_retries=retry))   # also waits out 429 "slow down" replies
     session.headers.update({
         "Accept": "application/json",
         "User-Agent": "group-publications-builder",
@@ -487,8 +517,279 @@ def collect_researcher(
 
 
 # ─────────────────────────────────────────────────────────────────────────────
+# Grant acknowledgments
+# ─────────────────────────────────────────────────────────────────────────────
+
+def grant_serial(grant_number: str) -> str:
+    """P01AG082653 → AG082653 (institute code + serial number, which every source uses)."""
+    match = re.search(r"([A-Z]{2})(\d{6})", grant_number.upper())
+    if not match:
+        raise ValueError(f"Can't read the grant number {grant_number!r}")
+    return match.group(1) + match.group(2)
+
+
+def core_project_number(grant_number: str) -> str:
+    """5P01AG082653-02 or P01AG082653-01A1 → P01AG082653."""
+    match = re.search(r"([A-Z]\d{2}[A-Z]{2}\d{6})", grant_number.upper())
+    return match.group(1) if match else grant_number.upper()
+
+
+def reporter_pmids(session: requests.Session, core_project: str) -> list[str]:
+    pmids, offset, limit = [], 0, 500
+    while True:
+        response = session.post(
+            REPORTER_API,
+            json={"criteria": {"core_project_nums": [core_project]}, "offset": offset, "limit": limit},
+            timeout=REQUEST_TIMEOUT,
+        )
+        response.raise_for_status()
+        data = response.json()
+        results = data.get("results") or []
+        pmids += [str(r["pmid"]) for r in results if r.get("pmid")]
+        offset += limit
+        if len(results) < limit or offset >= int((data.get("meta") or {}).get("total") or 0):
+            return pmids
+        time.sleep(1)   # RePORTER asks for no more than one request per second
+
+
+def pmc_pmids(term: str) -> list[str]:
+    """Search PubMed Central full text (which includes acknowledgments) and map hits to PMIDs."""
+    def search():
+        handle = Entrez.esearch(db="pmc", term=term, retmax=PUBMED_MAX_RESULTS)
+        try:
+            return Entrez.read(handle)
+        finally:
+            handle.close()
+
+    pmc_ids = with_retries(search, label="PMC search").get("IdList", [])
+    time.sleep(PUBMED_PAUSE_SECONDS)
+    pmids = []
+
+    for start in range(0, len(pmc_ids), PUBMED_BATCH_SIZE):
+        batch = pmc_ids[start:start + PUBMED_BATCH_SIZE]
+
+        def summarize(ids=batch):
+            handle = Entrez.esummary(db="pmc", id=",".join(ids))
+            try:
+                return Entrez.read(handle)
+            finally:
+                handle.close()
+
+        for record in with_retries(summarize, label="PMC summary"):
+            article_ids = record.get("ArticleIds") or {}
+            pmid = str(article_ids.get("pmid") or "").strip() if hasattr(article_ids, "get") else ""
+            if pmid.isdigit() and pmid != "0":
+                pmids.append(pmid)
+        time.sleep(PUBMED_PAUSE_SECONDS)
+
+    return pmids
+
+
+def strip_markup(text) -> str:
+    return clean_text(html.unescape(re.sub(r"<[^>]+>", " ", str(text or ""))))
+
+
+def initials(given: str) -> str:
+    return "".join(part[0] for part in re.split(r"[\s.\-]+", given or "") if part)
+
+
+def europepmc_records(session: requests.Session, serial: str) -> list[Publication]:
+    """Europe PMC searches grant lists, acknowledgment/funding sections and open-access full text."""
+    query = f'"{serial}" OR GRANT_ID:"{serial}" OR ACK_FUND:"{serial}"'
+    publications, cursor = [], "*"
+    while True:
+        response = session.get(
+            EUROPEPMC_API,
+            params={"query": query, "format": "json", "pageSize": 1000, "cursorMark": cursor, "resultType": "lite"},
+            timeout=REQUEST_TIMEOUT,
+        )
+        response.raise_for_status()
+        data = response.json()
+        results = (data.get("resultList") or {}).get("result") or []
+        for r in results:
+            authors = [a.strip().rstrip(".") for a in (r.get("authorString") or "").split(",") if a.strip()]
+            source, record_id = r.get("source", ""), r.get("id", "")
+            publications.append(Publication(
+                source="Europe PMC",
+                title=strip_markup(r.get("title")).rstrip(".") or "Untitled work",
+                year=int(r["pubYear"]) if str(r.get("pubYear", "")).isdigit() else 0,
+                doi=normalize_doi(r.get("doi")),
+                pmid=str(r.get("pmid") or ""),
+                journal=clean_text(r.get("journalTitle") or ("Preprint" if source == "PPR" else "")),
+                volume=clean_text(r.get("journalVolume")),
+                issue=clean_text(r.get("issue")),
+                pages=clean_text(r.get("pageInfo")),
+                type="Preprint" if source == "PPR" else "",
+                authors=[a for a in authors if a.lower() != "et al"],
+                url=f"https://europepmc.org/article/{source}/{record_id}" if source and record_id else "",
+            ))
+        next_cursor = data.get("nextCursorMark")
+        if not results or not next_cursor or next_cursor == cursor:
+            return publications
+        cursor = next_cursor
+
+
+def crossref_records(session: requests.Session, serial: str, core_project: str) -> list[Publication]:
+    """Publisher-deposited award numbers. The filter matches loosely, so every hit is checked."""
+    found: dict[str, Publication] = {}
+    variants = [core_project, f"{core_project[:3]} {serial}", serial]
+    for variant in variants:
+        cursor = "*"
+        while True:
+            response = session.get(
+                CROSSREF_API,
+                params={
+                    "filter": f"award.number:{variant}", "rows": 200, "cursor": cursor,
+                    "select": "DOI,title,funder,type,issued,container-title,author,URL,volume,issue,page",
+                },
+                timeout=60,
+            )
+            response.raise_for_status()
+            message = response.json()["message"]
+            items = message.get("items") or []
+            for item in items:
+                awards = [a for f in item.get("funder") or [] for a in f.get("award") or []]
+                if not any(serial in re.sub(r"[^A-Z0-9]", "", a.upper()) for a in awards):
+                    continue
+                doi = normalize_doi(item.get("DOI"))
+                date = ((item.get("issued") or {}).get("date-parts") or [[None]])[0]
+                kind = item.get("type") or ""
+                found[doi] = Publication(
+                    source="Crossref",
+                    title=strip_markup((item.get("title") or [""])[0]).rstrip(".") or "Untitled work",
+                    year=int(date[0]) if date and date[0] else 0,
+                    doi=doi,
+                    journal=strip_markup((item.get("container-title") or [""])[0]),
+                    volume=clean_text(item.get("volume")),
+                    issue=clean_text(item.get("issue")),
+                    pages=clean_text(item.get("page")),
+                    type="Preprint" if kind == "posted-content" else kind.replace("-", " ").title(),
+                    authors=[
+                        f"{a.get('family', '')} {initials(a.get('given', ''))}".strip()
+                        for a in item.get("author") or [] if a.get("family")
+                    ],
+                    url=item.get("URL") or "",
+                )
+            cursor = message.get("next-cursor")
+            if len(items) < 200 or not cursor:
+                break
+            time.sleep(1)
+        time.sleep(1)   # Crossref throttles fast clients
+    return list(found.values())
+
+
+def openalex_records(session: requests.Session, serial: str, core_project: str) -> list[Publication]:
+    """OpenAlex funding metadata (award ids) plus its full-text index."""
+    found: dict[str, Publication] = {}
+    for filter_text in (f"awards.funder_award_id:{core_project}", f"fulltext.search:{serial}"):
+        cursor = "*"
+        while cursor:
+            response = session.get(
+                OPENALEX_API, params={"filter": filter_text, "per-page": 200, "cursor": cursor}, timeout=60,
+            )
+            response.raise_for_status()
+            data = response.json()
+            for w in data.get("results") or []:
+                biblio = w.get("biblio") or {}
+                pages = "-".join(x for x in (biblio.get("first_page"), biblio.get("last_page")) if x)
+                venue = ((w.get("primary_location") or {}).get("source") or {}).get("display_name") or ""
+                kind = w.get("type") or ""
+                publication = Publication(
+                    source="OpenAlex",
+                    title=strip_markup(w.get("display_name") or w.get("title")).rstrip(".") or "Untitled work",
+                    year=w.get("publication_year") or 0,
+                    doi=normalize_doi(w.get("doi")),
+                    pmid=((w.get("ids") or {}).get("pmid") or "").rstrip("/").rsplit("/", 1)[-1],
+                    journal=clean_text(venue),
+                    volume=clean_text(biblio.get("volume")),
+                    issue=clean_text(biblio.get("issue")),
+                    pages=pages,
+                    type=kind.replace("-", " ").title(),
+                    authors=[
+                        clean_text(((a or {}).get("author") or {}).get("display_name"))
+                        for a in w.get("authorships") or []
+                    ],
+                    url=w.get("id") or "",
+                )
+                found[publication.doi or publication.pmid or w.get("id", "")] = publication
+            cursor = (data.get("meta") or {}).get("next_cursor")
+            time.sleep(0.2)
+    return list(found.values())
+
+
+def identity_keys(publication: Publication) -> list[str]:
+    keys = []
+    if publication.pmid:
+        keys.append(f"pmid:{publication.pmid}")
+    if publication.doi:
+        keys.append(f"doi:{publication.doi}")
+    return keys
+
+
+def collect_grant(session: requests.Session, grant_number: str, failures: list[dict]) -> tuple[dict[str, set[str]], list[Occurrence]]:
+    """Find works that mention the grant. Returns {"pmid:…"/"doi:…": sources} and their records."""
+    serial = grant_serial(grant_number)
+    core_project = core_project_number(grant_number)
+    sources: dict[str, set[str]] = defaultdict(set)
+    pmids_to_fetch: set[str] = set()
+    occurrences: list[Occurrence] = []
+
+    # Sources that return PMIDs only (full metadata comes from PubMed afterwards).
+    pmid_lookups = [
+        ("PubMed grant field", GRANT_PUBMED, lambda: pubmed_search(f"{serial}[Grant Number]")),
+        ("NIH RePORTER", GRANT_REPORTER, lambda: reporter_pmids(session, core_project)),
+        ("PMC full text", GRANT_PMC, lambda: pmc_pmids(f'"{serial}"')),
+    ]
+    # Sources that return full records, including preprints and papers outside PubMed.
+    record_lookups = [
+        ("Europe PMC", GRANT_EUROPEPMC, lambda: europepmc_records(session, serial)),
+        ("Crossref", GRANT_CROSSREF, lambda: crossref_records(session, serial, core_project)),
+        ("OpenAlex", GRANT_OPENALEX, lambda: openalex_records(session, serial, core_project)),
+    ]
+
+    def failed(label: str, error: Exception):
+        failures.append({"name": grant_number, "slug": "", "source": label, "error": str(error)})
+        log.warning("  %s failed: %s", label, error)
+
+    for label, kind, lookup in pmid_lookups:
+        try:
+            found = lookup()
+            log.info("  %s: %d", label, len(found))
+            for pmid in found:
+                sources[f"pmid:{pmid}"].add(kind)
+                pmids_to_fetch.add(pmid)
+        except Exception as error:  # noqa: BLE001
+            failed(label, error)
+
+    for label, kind, lookup in record_lookups:
+        try:
+            found = lookup()
+            log.info("  %s: %d", label, len(found))
+            for publication in found:
+                for key in identity_keys(publication):
+                    sources[key].add(kind)
+                if publication.pmid:
+                    pmids_to_fetch.add(publication.pmid)
+                occurrences.append(Occurrence("", publication, set()))
+        except Exception as error:  # noqa: BLE001
+            failed(label, error)
+
+    if pmids_to_fetch:
+        try:
+            for record in pubmed_summaries(sorted(pmids_to_fetch, key=int)):
+                occurrences.append(Occurrence("", parse_pubmed_record(record), set()))
+        except Exception as error:  # noqa: BLE001
+            failed("PubMed fetch (grant)", error)
+
+    return sources, occurrences
+
+
+# ─────────────────────────────────────────────────────────────────────────────
 # Merging duplicates
 # ─────────────────────────────────────────────────────────────────────────────
+
+# Whose metadata wins when the same work comes from several places.
+SOURCE_RANK = {"PubMed": 0, "Crossref": 1, "Europe PMC": 2, "OpenAlex": 3, "ORCID": 4}
 
 MERGE_FIELDS = ("title", "year", "doi", "pmid", "journal", "volume", "issue", "pages", "type", "authors", "url")
 
@@ -517,11 +818,11 @@ def group_occurrences(occurrences: list[Occurrence]) -> list[list[Occurrence]]:
     return list(groups.values())
 
 
-def build_work(group: list[Occurrence], roster_order: dict[str, int]) -> dict:
+def build_work(group: list[Occurrence], roster_order: dict[str, int], grant_sources: dict[str, set[str]]) -> dict:
     # Prefer PubMed metadata, then records with a DOI, then the longest author list.
     records = sorted(
         (o.publication for o in group),
-        key=lambda p: (p.source != "PubMed", not p.doi, -len(p.authors)),
+        key=lambda p: (SOURCE_RANK.get(p.source, 9), not p.doi, -len(p.authors)),
     )
     work = {name: getattr(records[0], name) for name in MERGE_FIELDS}
     for record in records[1:]:
@@ -531,9 +832,16 @@ def build_work(group: list[Occurrence], roster_order: dict[str, int]) -> dict:
 
     evidence_by_member: dict[str, set[str]] = defaultdict(set)
     for occurrence in group:
-        evidence_by_member[occurrence.slug] |= occurrence.evidence
+        if occurrence.slug:     # grant-only records have no member attached
+            evidence_by_member[occurrence.slug] |= occurrence.evidence
+
+    found_by: set[str] = set()
+    for record in records:
+        for key in identity_keys(record):
+            found_by |= grant_sources.get(key, set())
 
     work["sources"] = sorted({r.source for r in records})
+    work["grant_sources"] = sorted(found_by)
     work["members"] = [
         {
             "slug": slug,
@@ -549,7 +857,7 @@ def build_work(group: list[Occurrence], roster_order: dict[str, int]) -> dict:
 # Dataset
 # ─────────────────────────────────────────────────────────────────────────────
 
-def build_dataset(researchers: list[Researcher], use_orcid: bool) -> dict:
+def build_dataset(researchers: list[Researcher], use_orcid: bool, use_grant: bool = True) -> dict:
     session = make_session()
     failures: list[dict] = []
     occurrences: list[Occurrence] = []
@@ -560,12 +868,24 @@ def build_dataset(researchers: list[Researcher], use_orcid: bool) -> dict:
         log.info("  %d records", len(found))
         occurrences.extend(found)
 
-    return assemble_dataset(researchers, occurrences, failures)
+    grant_sources: dict[str, set[str]] = {}
+    if use_grant and GRANT_NUMBER:
+        log.info("Publications acknowledging %s", GRANT_NUMBER)
+        grant_sources, grant_records = collect_grant(session, GRANT_NUMBER, failures)
+        occurrences.extend(grant_records)
+
+    return assemble_dataset(researchers, occurrences, failures, grant_sources)
 
 
-def assemble_dataset(researchers: list[Researcher], occurrences: list[Occurrence], failures: list[dict]) -> dict:
+def assemble_dataset(
+    researchers: list[Researcher],
+    occurrences: list[Occurrence],
+    failures: list[dict],
+    grant_sources: dict[str, set[str]] | None = None,
+) -> dict:
+    grant_sources = grant_sources or {}
     roster_order = {r.slug: i for i, r in enumerate(researchers)}
-    works = [build_work(group, roster_order) for group in group_occurrences(occurrences)]
+    works = [build_work(group, roster_order, grant_sources) for group in group_occurrences(occurrences)]
     works.sort(key=lambda w: (-w["year"], w["title"].lower()))
     for index, work in enumerate(works, start=1):
         work["id"] = index
@@ -593,13 +913,19 @@ def assemble_dataset(researchers: list[Researcher], occurrences: list[Occurrence
         "schema_version": SCHEMA_VERSION,
         "group_name": GROUP_NAME,
         "generated_at": now.isoformat(timespec="seconds"),
+        "grant": {
+            "number": GRANT_NUMBER,
+            "core_project": core_project_number(GRANT_NUMBER) if GRANT_NUMBER else "",
+            "searched": bool(grant_sources) or any(f["name"] == GRANT_NUMBER for f in failures),
+        },
         "totals": {
             "researchers": len(researchers),
             "researchers_with_orcid": sum(1 for r in researchers if r.orcid),
             "publications": len(works),
             "shared_publications": sum(1 for w in works if len(w["members"]) >= 2),
             "collaborating_pairs": len(pair_counts),
-            "needs_review": sum(1 for w in works if not any(m["confirmed"] for m in w["members"])),
+            "needs_review": sum(1 for w in works if w["members"] and not any(m["confirmed"] for m in w["members"])),
+            "grant_publications": sum(1 for w in works if w["grant_sources"]),
         },
         "researchers": [
             {
@@ -656,6 +982,7 @@ def parse_args(argv=None) -> argparse.Namespace:
     parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT_DIR, help="where to write the page and JSON (default: docs/)")
     parser.add_argument("--only", action="append", default=[], metavar="TEXT", help="only members whose name contains TEXT (repeatable)")
     parser.add_argument("--skip-orcid", action="store_true", help="skip ORCID profiles (PubMed only)")
+    parser.add_argument("--skip-grant", action="store_true", help="skip the grant-acknowledgment search")
     parser.add_argument("--render-only", action="store_true", help="rebuild index.html from the existing JSON without fetching")
     parser.add_argument("--strict", action="store_true", help="exit with an error if any lookup failed")
     parser.add_argument("-v", "--verbose", action="store_true", help="show debug output")
@@ -686,7 +1013,7 @@ def main(argv=None) -> int:
         if not researchers:
             raise SystemExit("No valid researcher entries found.")
 
-        data = build_dataset(researchers, use_orcid=not args.skip_orcid)
+        data = build_dataset(researchers, use_orcid=not args.skip_orcid, use_grant=not args.skip_grant)
         write_json(data, json_path)
         log.info("Wrote %s", json_path)
 
@@ -695,9 +1022,9 @@ def main(argv=None) -> int:
 
     totals = data["totals"]
     log.info(
-        "%d members · %d publications · %d shared · %d collaborating pairs · %d need review",
+        "%d members · %d publications · %d shared · %d collaborating pairs · %d need review · %d acknowledge %s",
         totals["researchers"], totals["publications"], totals["shared_publications"],
-        totals["collaborating_pairs"], totals["needs_review"],
+        totals["collaborating_pairs"], totals["needs_review"], totals["grant_publications"], data["grant"]["number"],
     )
     if data["failures"]:
         log.warning("%d lookups failed (listed in the JSON and on the page).", len(data["failures"]))
